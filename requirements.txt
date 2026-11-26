@@ -1,0 +1,5 @@
+anthropic
+feedparser
+python-dotenv
+flask
+google-genai

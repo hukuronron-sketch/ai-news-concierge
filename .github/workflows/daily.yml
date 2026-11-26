@@ -1,0 +1,47 @@
+# 毎朝ニュースを集めてAIで要約し、GitHub Pagesに公開する設定
+name: 毎朝のニュース更新
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 世界標準時21:00 = 日本時間 朝6:00（数十分遅れることがあります）
+  workflow_dispatch:        # GitHubの画面の「Run workflow」ボタンで手動でも動かせる
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 道具をインストール
+        run: pip install -r requirements.txt
+      - name: ニュース取得とAI要約
+        run: python generate.py
+        env:
+          AI_PROVIDER: gemini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: 公開用ページを作る
+        run: python build_static.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
