@@ -52,7 +52,7 @@ class Digest(BaseModel):
 LIMITS = {"must_know": 3, "students": 5, "job_hunting": 5}
 
 
-def _ask_gemini(user_text: str) -> tuple[Digest, str, dict]:
+def _ask_gemini(system: str, user_text: str, schema):
     from google import genai
     from google.genai import errors, types
 
@@ -67,9 +67,9 @@ def _ask_gemini(user_text: str) -> tuple[Digest, str, dict]:
             model=model,
             contents=user_text,
             config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_PROMPT,
+                system_instruction=system,
                 response_mime_type="application/json",
-                response_schema=Digest,
+                response_schema=schema,
             ),
         )
     except errors.APIError as e:
@@ -84,10 +84,10 @@ def _ask_gemini(user_text: str) -> tuple[Digest, str, dict]:
     usage = response.usage_metadata
     tokens = {"input": getattr(usage, "prompt_token_count", 0) or 0,
               "output": getattr(usage, "candidates_token_count", 0) or 0}
-    return Digest.model_validate_json(response.text), model, tokens
+    return schema.model_validate_json(response.text), model, tokens
 
 
-def _ask_claude(user_text: str) -> tuple[Digest, str, dict]:
+def _ask_claude(system: str, user_text: str, schema):
     import anthropic
 
     key = os.getenv("ANTHROPIC_API_KEY", "")
@@ -98,9 +98,9 @@ def _ask_claude(user_text: str) -> tuple[Digest, str, dict]:
     response = anthropic.Anthropic().messages.parse(
         model=model,
         max_tokens=16000,
-        system=SYSTEM_PROMPT,
+        system=system,
         messages=[{"role": "user", "content": user_text}],
-        output_format=Digest,
+        output_format=schema,
     )
     if response.stop_reason == "refusal":
         raise RuntimeError("AIが今回の処理を断りました。時間をおいてもう一度試してください。")
@@ -110,6 +110,13 @@ def _ask_claude(user_text: str) -> tuple[Digest, str, dict]:
     return response.parsed_output, model, tokens
 
 
+def ask_ai(system: str, user_text: str, schema):
+    """AIに1回だけ質問して、schema の形の答えを受け取る。(答え, モデル名, トークン数) を返す。"""
+    provider = os.getenv("AI_PROVIDER", "gemini").strip().lower()
+    ask = _ask_claude if provider == "claude" else _ask_gemini
+    return ask(system, user_text, schema)
+
+
 def summarize(articles: list[dict]) -> dict:
     news_list = [
         {"id": a["id"], "title": a["title"], "snippet": a["snippet"], "source": a["source"]}
@@ -117,9 +124,7 @@ def summarize(articles: list[dict]) -> dict:
     ]
     user_text = "今日のニュース一覧です:\n" + json.dumps(news_list, ensure_ascii=False)
 
-    provider = os.getenv("AI_PROVIDER", "gemini").strip().lower()
-    ask = _ask_claude if provider == "claude" else _ask_gemini
-    digest, model, tokens = ask(user_text)
+    digest, model, tokens = ask_ai(SYSTEM_PROMPT, user_text, Digest)
 
     # AIが選んだ id から、リンク・配信元・日時は元のRSSのものを付ける（AIに作らせない）
     by_id = {a["id"]: a for a in articles}

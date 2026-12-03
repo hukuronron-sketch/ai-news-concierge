@@ -9,20 +9,38 @@
 <body>
 <header>
   <h1>AIニュースコンシェルジュ</h1>
-  <p class="meta" id="meta"></p>
-  <button type="button" id="refresh">更新する</button>
-  <p class="meta" id="refresh-note"></p>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-daily" class="tab" aria-selected="true">📰 毎日のニュース</button>
+    <button type="button" role="tab" id="tab-weekly" class="tab" aria-selected="false">🗓 今週のまとめ</button>
+  </div>
 
-  <nav class="datenav" aria-label="日付の切り替え">
-    <button type="button" id="prev" class="sub">◀ 前の日</button>
-    <select id="date-select" aria-label="日付を選ぶ"></select>
-    <button type="button" id="next" class="sub">次の日 ▶</button>
-  </nav>
+  <!-- 毎日のニュースの操作 -->
+  <div id="daily-controls">
+    <p class="meta" id="meta"></p>
+    <button type="button" id="refresh">更新する</button>
+    <p class="meta" id="refresh-note"></p>
+    <nav class="datenav" aria-label="日付の切り替え">
+      <button type="button" id="prev" class="sub">◀ 前の日</button>
+      <select id="date-select" aria-label="日付を選ぶ"></select>
+      <button type="button" id="next" class="sub">次の日 ▶</button>
+    </nav>
+  </div>
+
+  <!-- 今週のまとめの操作 -->
+  <div id="weekly-controls" hidden>
+    <p class="meta" id="week-meta"></p>
+    <nav class="datenav" aria-label="週の切り替え">
+      <button type="button" id="prev-week" class="sub">◀ 前の週</button>
+      <select id="week-select" aria-label="週を選ぶ"></select>
+      <button type="button" id="next-week" class="sub">次の週 ▶</button>
+    </nav>
+  </div>
 </header>
 
 <main>
   <div id="notice"></div>
   <div id="daily"></div>
+  <div id="weekly" hidden></div>
 </main>
 
 <footer>要約はAIが見出しと紹介文から作成しています。正確な内容は元記事でご確認ください。</footer>

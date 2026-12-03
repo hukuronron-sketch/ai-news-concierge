@@ -1,0 +1,55 @@
+# 毎週日曜の夜に、その週のニュースをAIでまとめて公開する設定（AIを使うのは週1回だけ）
+name: 毎週のまとめ
+
+on:
+  schedule:
+    - cron: "0 12 * * 0"   # 世界標準時 日曜12:00 = 日本時間 日曜21:00（数十分遅れることがあります）
+  workflow_dispatch:        # GitHubの画面の「Run workflow」ボタンで手動でも動かせる
+
+permissions:
+  contents: write   # data/weekly に今週のまとめを記録するため
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 道具をインストール
+        run: pip install -r requirements.txt
+      - name: 今週のまとめを作る
+        run: python weekly.py
+        env:
+          AI_PROVIDER: gemini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: まとめをリポジトリに記録
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weekly
+          git diff --cached --quiet || git commit -m "週まとめを保存 $(TZ=Asia/Tokyo date +%G-W%V)"
+          git pull --rebase origin main
+          git push origin main
+      - name: 公開用ページを作る
+        run: python build_static.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

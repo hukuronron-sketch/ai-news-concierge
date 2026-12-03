@@ -7,6 +7,8 @@
 | `fetch_news.py` | RSSから見出し・紹介文・リンクを集める（全文は取らない） |
 | `summarize.py` | AI（Gemini）に3分類・要約・「なぜ重要か」を作ってもらう |
 | `generate.py` | 上の2つを動かして、日付ごとのファイル（`2026-12-03.json`）と日付一覧（`index.json`）を保存 |
+| `weekly.py` | 週1回、その週（月〜日）の保存済みニュースをAIで「今週のまとめ」にして `data/weekly/` に保存 |
+| `.github/workflows/` | `daily.yml`＝毎朝6時、`weekly.yml`＝日曜21時に自動で動く設定 |
 | `web/` | 画面（`index.html`・`app.js`・`style.css`）。JSONを読んで表示する |
 | `build_static.py` | 公開用の `site/` を作る（`web/` ＋ `data/`） |
 | `app.py` | 自分のパソコンで画面を確かめるためのサーバー |
