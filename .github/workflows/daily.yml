@@ -37,7 +37,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "ニュースを保存 $(TZ=Asia/Tokyo date +%F)"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main   # 同じ日の保存がぶつかったら、新しい方を残す
           git push origin main
       - name: 公開用ページを作る
         run: python build_static.py
