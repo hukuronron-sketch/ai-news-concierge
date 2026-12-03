@@ -52,6 +52,92 @@ function notice(msg) { $("notice").replaceChildren(msg ? el("p", { class: "notic
 function setHash(h) { if (location.hash !== h) history.replaceState(null, "", h); }
 function extLink(href, text) { return el("a", { href: safeUrl(href), target: "_blank", rel: "noopener", text }); }
 
+// ================= あなたの設定（この端末の localStorage にだけ保存。外部には送らない） =================
+const SETTINGS_KEY = "ainews.settings.v1";
+let TAGS = { grades: [], industries: [], hobbies: [] };
+const EMPTY_SETTINGS = { grade: "", industries: [], hobbies: [] };
+
+function loadSettings() {
+  try {
+    const s = JSON.parse(localStorage.getItem(SETTINGS_KEY) || "null");
+    if (!s) return { ...EMPTY_SETTINGS };
+    return {  // 一覧にない値は捨てる
+      grade: TAGS.grades.includes(s.grade) ? s.grade : "",
+      industries: (s.industries || []).filter((x) => TAGS.industries.includes(x)),
+      hobbies: (s.hobbies || []).filter((x) => TAGS.hobbies.includes(x)),
+    };
+  } catch { return { ...EMPTY_SETTINGS }; }
+}
+function saveSettings(s) {
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(s)); return true; }
+  catch { return false; }  // プライベートモードなどで保存できないとき
+}
+function clearSettings() { try { localStorage.removeItem(SETTINGS_KEY); } catch { /* 何もしない */ } }
+
+function buildSettingsForm() {
+  const s = loadSettings();
+  const choice = (type, name, value, checked, label) => {
+    const input = el("input", { type, name, value });
+    input.checked = checked;
+    return el("label", {}, [input, label ?? value]);
+  };
+  $("choices-grade").replaceChildren(
+    choice("radio", "grade", "", !s.grade, "選ばない"),
+    ...TAGS.grades.map((g) => choice("radio", "grade", g, s.grade === g)));
+  $("choices-industries").replaceChildren(
+    ...TAGS.industries.map((t) => choice("checkbox", "industries", t, s.industries.includes(t))));
+  $("choices-hobbies").replaceChildren(
+    ...TAGS.hobbies.map((t) => choice("checkbox", "hobbies", t, s.hobbies.includes(t))));
+}
+function openSettings() {
+  buildSettingsForm();
+  $("settings").hidden = false;
+  $("settings").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function closeSettings() { $("settings").hidden = true; }
+
+// その日のニュースから、設定のタグに合うものを最大5件選ぶ
+function recommend(data, s) {
+  const want = new Set([...s.industries, ...s.hobbies]);
+  if (!want.size) return null;  // 業界も趣味も選んでいない人には出さない
+  const upper = ["3年生", "4年生", "大学院生"].includes(s.grade);
+  const lower = ["1年生", "2年生"].includes(s.grade);
+  const pool = [];
+  for (const [key] of CATEGORIES) for (const n of (data.categories || {})[key] || []) pool.push({ n, cat: key });
+  for (const n of data.extra || []) pool.push({ n, cat: "extra" });
+  return pool
+    .map(({ n, cat }) => {
+      const t = n.tags || {};
+      const matched = [...(t.industries || []), ...(t.hobbies || [])].filter((x) => want.has(x));
+      let score = matched.length * 10;          // 一致したタグが多いほど上に
+      if (upper && cat === "job_hunting") score += 3;  // 3・4年生と院生は就活の記事を少し優先
+      if (lower && cat === "students") score += 3;     // 1・2年生は学生向けの記事を少し優先
+      if (cat === "must_know") score += 1;
+      return { n, matched, score };
+    })
+    .filter((r) => r.matched.length)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5);
+}
+
+function recSection(data) {
+  const s = loadSettings();
+  const recs = recommend(data, s);
+  if (recs === null) return null;
+  const who = [s.grade, ...s.industries, ...s.hobbies].filter(Boolean).join("・");
+  return el("section", { class: "recs" }, [
+    el("h2", { text: "✨ あなたへのおすすめ" }),
+    el("p", { class: "hint", text: `設定（${who}）に合うニュース` }),
+    ...(recs.length
+      ? recs.map((r) => {
+          const c = card(r.n);
+          c.prepend(el("div", { class: "match" }, r.matched.map((m) => el("span", { class: "chip", text: m }))));
+          return c;
+        })
+      : [el("p", { class: "empty", text: "この日は、あなたの設定に合うニュースはありませんでした。" })]),
+  ]);
+}
+
 // ---- 画面の切り替え（毎日 / 今週） ----
 function showMode(mode) {
   const weekly = mode === "weekly";
@@ -90,6 +176,8 @@ async function showDay(day) {
   $("meta").textContent = `${fmtDate(day)}のニュース ・ ${fmtTime(data.generated_at)} 作成 ・ ${data.article_count}件からAIが厳選`;
   const parts = [];
   if (data.model === "dummy") parts.push(el("p", { class: "notice", text: "この日は練習モードの表示です（AIは使っていません）。" }));
+  const recs = recSection(data);  // 設定がある人だけ、いちばん上におすすめ
+  if (recs) parts.push(recs);
   for (const [key, label, icon] of CATEGORIES) {
     const items = (data.categories || {})[key] || [];
     parts.push(el("section", {}, [
@@ -236,4 +324,27 @@ $("tab-daily").addEventListener("click", () => openDaily(currentDay));
 $("tab-weekly").addEventListener("click", () => openWeekly(currentWeek));
 window.addEventListener("hashchange", route);
 
-loadDates().then(route);
+$("open-settings").addEventListener("click", () => ($("settings").hidden ? openSettings() : closeSettings()));
+$("close-settings").addEventListener("click", closeSettings);
+$("clear-settings").addEventListener("click", () => {
+  clearSettings();
+  buildSettingsForm();
+  if (currentDay && !$("daily").hidden) showDay(currentDay);
+  notice("設定を消しました。");
+});
+$("settings-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const form = new FormData(e.target);
+  const ok = saveSettings({
+    grade: form.get("grade") || "",
+    industries: form.getAll("industries"),
+    hobbies: form.getAll("hobbies"),
+  });
+  closeSettings();
+  if (currentDay) showDay(currentDay);  // おすすめを出すために毎日のニュースへ
+  notice(ok ? "設定を保存しました（この端末の中だけ）。" : "このブラウザでは設定を保存できませんでした（プライベートモードなど）。");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+getJSON("tags.json").then((t) => { TAGS = t; }).catch(() => {})
+  .then(loadDates).then(route);

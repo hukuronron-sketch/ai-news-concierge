@@ -10,6 +10,7 @@
 | `weekly.py` | 週1回、その週（月〜日）の保存済みニュースをAIで「今週のまとめ」にして `data/weekly/` に保存 |
 | `.github/workflows/` | `daily.yml`＝毎朝6時、`weekly.yml`＝日曜21時に自動で動く設定 |
 | `web/` | 画面（`index.html`・`app.js`・`style.css`）。JSONを読んで表示する |
+| `web/tags.json` | 学年・業界・趣味の一覧。AIが付けるタグと設定画面の選択肢は、どちらもこのファイルを使う |
 | `build_static.py` | 公開用の `site/` を作る（`web/` ＋ `data/`） |
 | `app.py` | 自分のパソコンで画面を確かめるためのサーバー |
 | `data/` | GitHubの自動実行が毎朝記録するニュース（要約とリンクだけ） |

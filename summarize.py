@@ -7,8 +7,15 @@
 
 import json
 import os
+from pathlib import Path
+from typing import Literal
 
 from pydantic import BaseModel
+
+# タグの一覧（設定画面と同じファイルを使う。ここにない言葉はAIも返せない）
+TAGS = json.loads((Path(__file__).parent / "web" / "tags.json").read_text(encoding="utf-8"))
+Industry = Literal[tuple(TAGS["industries"])]
+Hobby = Literal[tuple(TAGS["hobbies"])]
 
 SYSTEM_PROMPT = """あなたは日本の大学生のためのニュース編集者です。
 読者は、忙しくてニュースを追えない大学生です。「これだけ読めば今日の大事なことがわかる」紙面を作ってください。
@@ -34,22 +41,44 @@ SYSTEM_PROMPT = """あなたは日本の大学生のためのニュース編集�
 - why_important: 「〜ため」で終わる40字以内の一言。抽象的な言葉（「経済動向に影響」「社会に影響」）ではなく、
   学生の暮らしで具体的に何が変わるかを書く。
   良い例: 「奨学金の返済額やバイト代の手取りが変わる可能性があるため」「来年の初任給や採用人数の目安になるため」「円安で留学費用や輸入品の値段が上がるため」
-  悪い例: 「今後の経済動向に大きな影響を与えるため」"""
+  悪い例: 「今後の経済動向に大きな影響を与えるため」
+
+■ その他の注目ニュース（extra）
+- 上の3カテゴリに入れなかった記事から、10〜15件を選ぶ。読者の志望業界や趣味に合わせて「おすすめ」に出すための候補。
+- いろいろな業界・趣味の話題がそろうように選ぶ（企業や業界の新しい動き、旅行・食・音楽・スポーツ・自然・テクノロジーなど暮らしや文化の話題）。
+- 「選ばないもの」のルールはここでも守る。summary と why_important の書き方も同じ。
+
+■ タグ（すべての選んだ記事に付ける）
+- industries: その記事に直接関係する業界を、決められた一覧から0〜3個。関係が薄ければ付けない。
+  「公務員」は公務員の採用・給与・働き方に関わる記事だけに付ける（政府の政策というだけでは付けない）。
+- hobbies: その記事が明らかに関係する趣味を、決められた一覧から0〜2個。こじつけで付けない（無ければ空にする）。"""
 
 
 class Pick(BaseModel):
     id: int
     summary: str
     why_important: str
+    industries: list[Industry]
+    hobbies: list[Hobby]
 
 
 class Digest(BaseModel):
     must_know: list[Pick]
     students: list[Pick]
     job_hunting: list[Pick]
+    extra: list[Pick]
 
 
-LIMITS = {"must_know": 3, "students": 5, "job_hunting": 5}
+LIMITS = {"must_know": 3, "students": 5, "job_hunting": 5, "extra": 15}
+
+
+def clean_tags(values, allowed: list[str], limit: int) -> list[str]:
+    """一覧にあるタグだけを、重複なしで残す（念のための二重チェック）。"""
+    out = []
+    for v in values or []:
+        if v in allowed and v not in out:
+            out.append(v)
+    return out[:limit]
 
 
 def _ask_gemini(system: str, user_text: str, schema):
@@ -143,7 +172,10 @@ def summarize(articles: list[dict]) -> dict:
                 "link": a["link"],
                 "source": a["source"],
                 "published": a["published"],
+                "tags": {"industries": clean_tags(pick.industries, TAGS["industries"], 3),
+                         "hobbies": clean_tags(pick.hobbies, TAGS["hobbies"], 2)},
             })
         result[category] = items[:limit]
 
-    return {"categories": result, "model": model, "tokens": tokens}
+    extra = result.pop("extra")  # おすすめ用の候補は、3カテゴリとは別に保存する
+    return {"categories": result, "extra": extra, "model": model, "tokens": tokens}

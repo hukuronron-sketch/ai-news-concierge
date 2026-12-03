@@ -8,7 +8,27 @@
 </head>
 <body>
 <header>
-  <h1>AIニュースコンシェルジュ</h1>
+  <div class="titlebar">
+    <h1>AIニュースコンシェルジュ</h1>
+    <button type="button" id="open-settings" class="sub">⚙ あなたの設定</button>
+  </div>
+
+  <!-- あなたの設定（この端末の中だけに保存） -->
+  <section id="settings" class="settings" hidden aria-label="あなたの設定">
+    <h2>⚙ あなたの設定</h2>
+    <p class="privacy">🔒 この設定はこの端末の中だけに保存されます。外部には送信されません。</p>
+    <form id="settings-form">
+      <fieldset><legend>学年</legend><div class="choices" id="choices-grade"></div></fieldset>
+      <fieldset><legend>志望業界（いくつでも）</legend><div class="choices" id="choices-industries"></div></fieldset>
+      <fieldset><legend>趣味（いくつでも）</legend><div class="choices" id="choices-hobbies"></div></fieldset>
+      <div class="settings-actions">
+        <button type="submit">保存する</button>
+        <button type="button" id="clear-settings" class="sub">設定を消す</button>
+        <button type="button" id="close-settings" class="sub">閉じる</button>
+      </div>
+    </form>
+  </section>
+
   <div class="tabs" role="tablist">
     <button type="button" role="tab" id="tab-daily" class="tab" aria-selected="true">📰 毎日のニュース</button>
     <button type="button" role="tab" id="tab-weekly" class="tab" aria-selected="false">🗓 今週のまとめ</button>

@@ -28,13 +28,19 @@ DATE_FILE = re.compile(r"^\d{4}-\d{2}-\d{2}\.json$")
 
 
 def _dummy_categories(articles: list[dict]) -> dict:
+    tags = json.loads((ROOT / "web" / "tags.json").read_text(encoding="utf-8"))
+    ind, hob = tags["industries"], tags["hobbies"]
+
     def item(a):
+        i = a["id"]  # 練習用に、順番にタグを割り当てる（AIは使わない）
         return {**{k: a[k] for k in ("title", "link", "source", "published")},
                 "summary": "（練習モードのため要約はありません）" + (a["snippet"][:60] or ""),
-                "why_important": "練習モードの仮の説明です"}
+                "why_important": "練習モードの仮の説明です",
+                "tags": {"industries": [ind[i % len(ind)]], "hobbies": [hob[i % len(hob)]] if i % 2 else []}}
     return {"categories": {"must_know": [item(a) for a in articles[0:3]],
                            "students": [item(a) for a in articles[3:7]],
                            "job_hunting": [item(a) for a in articles[7:11]]},
+            "extra": [item(a) for a in articles[11:26]],
             "model": "dummy", "tokens": {"input": 0, "output": 0}}
 
 
