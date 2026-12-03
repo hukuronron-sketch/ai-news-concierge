@@ -90,17 +90,30 @@ def _ask_gemini(system: str, user_text: str, schema):
         raise RuntimeError("GeminiのAPIキーが設定されていません。ai-news フォルダの .env に GEMINI_API_KEY を書いてください。")
     model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
+    import time
+
     client = genai.Client(api_key=key)
+    waits = [30, 60, 120]  # Geminiが混んでいる（500番台）ときは、少し待ってやり直す
     try:
-        response = client.models.generate_content(
-            model=model,
-            contents=user_text,
-            config=types.GenerateContentConfig(
-                system_instruction=system,
-                response_mime_type="application/json",
-                response_schema=schema,
-            ),
-        )
+        while True:
+            try:
+                response = client.models.generate_content(
+                    model=model,
+                    contents=user_text,
+                    config=types.GenerateContentConfig(
+                        system_instruction=system,
+                        response_mime_type="application/json",
+                        response_schema=schema,
+                    ),
+                )
+                break
+            except errors.APIError as e:
+                if e.code and e.code >= 500 and waits:
+                    w = waits.pop(0)
+                    print(f"Geminiが混雑中（{e.code}）。{w}秒待ってやり直します…", flush=True)
+                    time.sleep(w)
+                    continue
+                raise
     except errors.APIError as e:
         if e.code == 429:
             raise RuntimeError("Geminiの無料枠の回数制限に達しました。しばらく（または明日）待ってから試してください。") from e
