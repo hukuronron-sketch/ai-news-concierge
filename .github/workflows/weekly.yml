@@ -26,6 +26,7 @@ jobs:
       - name: 道具をインストール
         run: pip install -r requirements.txt
       - name: 今週のまとめを作る
+        continue-on-error: true
         run: python weekly.py
         env:
           AI_PROVIDER: gemini

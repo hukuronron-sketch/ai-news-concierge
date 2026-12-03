@@ -93,12 +93,17 @@ def _ask_gemini(system: str, user_text: str, schema):
     import time
 
     client = genai.Client(api_key=key)
-    waits = [30, 60, 120]  # Geminiが混んでいる（500番台）ときは、少し待ってやり直す
+    # Geminiが混んでいる（500番台）ときは、少し待ってやり直し、だめなら予備のモデルに切り替える
+    backups = [m for m in os.getenv("GEMINI_BACKUP_MODELS", "gemini-3.1-flash-lite,gemini-2.5-flash-lite").split(",") if m and m != model]
+    plan = [(model, 0), (model, 30), (model, 60)] + [(m, w) for m in backups for w in (0, 30)]
     try:
-        while True:
+        for i, (m, wait) in enumerate(plan):
+            if wait:
+                print(f"{wait}秒待ってやり直します（{m}）…", flush=True)
+                time.sleep(wait)
             try:
                 response = client.models.generate_content(
-                    model=model,
+                    model=m,
                     contents=user_text,
                     config=types.GenerateContentConfig(
                         system_instruction=system,
@@ -106,12 +111,11 @@ def _ask_gemini(system: str, user_text: str, schema):
                         response_schema=schema,
                     ),
                 )
+                model = m
                 break
             except errors.APIError as e:
-                if e.code and e.code >= 500 and waits:
-                    w = waits.pop(0)
-                    print(f"Geminiが混雑中（{e.code}）。{w}秒待ってやり直します…", flush=True)
-                    time.sleep(w)
+                if e.code and (e.code >= 500 or e.code == 404) and i < len(plan) - 1:
+                    print(f"Geminiが混雑中（{m}・{e.code}）", flush=True)
                     continue
                 raise
     except errors.APIError as e:

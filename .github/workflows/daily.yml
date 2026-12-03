@@ -26,6 +26,7 @@ jobs:
       - name: 道具をインストール
         run: pip install -r requirements.txt
       - name: ニュース取得とAI要約
+        continue-on-error: true   # AIが混雑して失敗しても、画面の更新は公開する（前日までのニュースを表示）
         run: python generate.py
         env:
           AI_PROVIDER: gemini
