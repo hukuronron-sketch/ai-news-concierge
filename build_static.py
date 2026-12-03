@@ -1,32 +1,26 @@
-"""公開用のページ（site/index.html）を作る。GitHub Pagesにはこの site フォルダを載せる。
+"""公開用のフォルダ（site/）を作る。GitHub Pagesにはこの site フォルダを載せる。
 
+中身: web/ の画面ファイル ＋ data/ に溜まったニュースのJSON（要約とリンクだけ。記事の全文は入っていない）
 使い方: python generate.py のあとに  python build_static.py
 """
 
 import shutil
-from pathlib import Path
 
-from app import CATEGORIES, app
-from generate import load_latest
+from generate import DATA_DIR, ROOT
 
-ROOT = Path(__file__).parent
 OUT = ROOT / "site"
 
 
-def build() -> Path:
-    data = load_latest()
-    if data is None:
-        raise SystemExit("data/latest.json がありません。先に python generate.py を実行してください。")
-
+def build():
+    if not (DATA_DIR / "index.json").exists():
+        raise SystemExit(f"{DATA_DIR.name}/index.json がありません。先に python generate.py を実行してください。")
+    # 前回の中身を消す（OneDriveではフォルダ自体を消せないことがあるので、中身だけ消す）
     OUT.mkdir(exist_ok=True)
-    with app.app_context():
-        html = app.jinja_env.get_template("index.html").render(
-            data=data, categories=CATEGORIES, public=True, messages=[],
-            css_href="style.css", refresh_url="",
-        )
-    (OUT / "index.html").write_text(html, encoding="utf-8")
-    shutil.copy(ROOT / "static" / "style.css", OUT / "style.css")
-    return OUT / "index.html"
+    for child in OUT.iterdir():
+        shutil.rmtree(child) if child.is_dir() else child.unlink()
+    shutil.copytree(ROOT / "web", OUT, dirs_exist_ok=True)
+    shutil.copytree(DATA_DIR, OUT / "data", dirs_exist_ok=True)
+    return OUT
 
 
 if __name__ == "__main__":

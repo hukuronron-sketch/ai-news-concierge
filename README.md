@@ -1,21 +1,22 @@
-# AIニュースコンシェルジュ（MVP）
+# AIニュースコンシェルジュ
 
 ## ファイルの役割
 | ファイル | やっていること |
 |---|---|
-| `feeds.py` | ニュースを集めるRSSの一覧（ここを編集すると取得先が変わる） |
+| `feeds.py` | ニュースを集めるRSSの一覧と、除外する言葉・配信元 |
 | `fetch_news.py` | RSSから見出し・紹介文・リンクを集める（全文は取らない） |
-| `summarize.py` | Claudeに3分類・要約・「なぜ重要か」を作ってもらう |
-| `generate.py` | 上の2つを順に動かして `data/` に保存する（1日1回用） |
-| `app.py` + `templates/` + `static/` | 画面を表示する |
+| `summarize.py` | AI（Gemini）に3分類・要約・「なぜ重要か」を作ってもらう |
+| `generate.py` | 上の2つを動かして、日付ごとのファイル（`2026-12-03.json`）と日付一覧（`index.json`）を保存 |
+| `web/` | 画面（`index.html`・`app.js`・`style.css`）。JSONを読んで表示する |
+| `build_static.py` | 公開用の `site/` を作る（`web/` ＋ `data/`） |
+| `app.py` | 自分のパソコンで画面を確かめるためのサーバー |
+| `data/` | GitHubの自動実行が毎朝記録するニュース（要約とリンクだけ） |
+| `data-local/` | 自分のパソコンで試したときの保存先（GitHubには上げない） |
 | `.env` | APIキーを書く場所（自分で作る・人に見せない） |
 
 ## 動かし方（PowerShell、このフォルダで）
 ```
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python generate.py --dummy   # 無料の練習モード
-python app.py                # → ブラウザで http://localhost:5000
+.venv\Scripts\python.exe generate.py --dummy                  # 無料の練習モード（今日の日付）
+.venv\Scripts\python.exe generate.py --dummy --date 2026-12-01 # 日付を指定して練習データを作る
+.venv\Scripts\python.exe app.py                               # → ブラウザで http://localhost:5000
 ```
-本番は `.env.example` を `.env` にコピーしてAPIキーを書き、`python generate.py` か画面の「更新する」ボタン。

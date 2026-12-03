@@ -1,4 +1,4 @@
-# 毎朝ニュースを集めてAIで要約し、GitHub Pagesに公開する設定
+# 毎朝ニュースを集めてAIで要約し、日付ごとに保存して、GitHub Pagesに公開する設定
 name: 毎朝のニュース更新
 
 on:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:        # GitHubの画面の「Run workflow」ボタンで手動でも動かせる
 
 permissions:
-  contents: read
+  contents: write   # data フォルダに今日のファイルを記録するため
   pages: write
   id-token: write
 
@@ -30,6 +30,14 @@ jobs:
         env:
           AI_PROVIDER: gemini
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: 今日の結果をリポジトリに記録（過去の日付を見られるように）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "ニュースを保存 $(TZ=Asia/Tokyo date +%F)"
+          git pull --rebase origin main
+          git push origin main
       - name: 公開用ページを作る
         run: python build_static.py
       - uses: actions/upload-pages-artifact@v4

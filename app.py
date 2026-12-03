@@ -1,54 +1,46 @@
-"""画面を表示する小さなWebサーバー。  起動: python app.py → ブラウザで http://localhost:5000"""
+"""自分のパソコンで画面を確かめるための小さなWebサーバー。
+起動: python app.py → ブラウザで http://localhost:5000
+公開版と同じ web/ の画面を使い、データは data-local/ から読みます。
+"""
 
 from datetime import datetime, timedelta
 
-from flask import Flask, flash, get_flashed_messages, redirect, render_template, request, url_for
+from flask import Flask, jsonify, send_from_directory
 
 from fetch_news import JST
-from generate import load_latest, run
+from generate import DATA_DIR, ROOT, load_day, run
 
 app = Flask(__name__)
-app.secret_key = "local-only"  # 画面にメッセージを出すためだけの値（自分のPC用）
-
-CATEGORIES = [
-    ("must_know", "今日絶対知るべきニュース", "🔥"),
-    ("students", "学生向け重要ニュース", "🎓"),
-    ("job_hunting", "就活生向け重要ニュース", "💼"),
-]
-COOLDOWN = timedelta(minutes=10)  # 押しすぎによるAPI料金の無駄づかいを防ぐ
+WEB_DIR = ROOT / "web"
+COOLDOWN = timedelta(minutes=10)  # 押しすぎによる無料枠の使いすぎを防ぐ
 
 
-@app.template_filter("jst")
-def jst(value: str | None) -> str:
-    if not value:
-        return ""
-    return datetime.fromisoformat(value).astimezone(JST).strftime("%m/%d %H:%M")
-
-
-@app.route("/")
+@app.get("/")
 def index():
-    return render_template(
-        "index.html", data=load_latest(), categories=CATEGORIES, public=False,
-        messages=get_flashed_messages(),
-        css_href=url_for("static", filename="style.css"), refresh_url=url_for("refresh"),
-    )
+    return send_from_directory(WEB_DIR, "index.html")
+
+
+@app.get("/data/<path:name>")
+def data(name):
+    return send_from_directory(DATA_DIR, name, max_age=0)
+
+
+@app.get("/<path:name>")
+def web_files(name):
+    return send_from_directory(WEB_DIR, name, max_age=0)
 
 
 @app.post("/refresh")
 def refresh():
-    latest = load_latest()
-    dummy = request.form.get("dummy") == "1"
-    if latest and not dummy and latest.get("model") != "dummy":
-        last = datetime.fromisoformat(latest["generated_at"])
-        if datetime.now(JST) - last < COOLDOWN:
-            flash("さっき更新したばかりです。10分ほどあけてからもう一度押してください。")
-            return redirect(url_for("index"))
+    today = load_day(f"{datetime.now(JST):%Y-%m-%d}")
+    if today and today.get("model") != "dummy":
+        if datetime.now(JST) - datetime.fromisoformat(today["generated_at"]) < COOLDOWN:
+            return jsonify(ok=False, message="さっき更新したばかりです。10分ほどあけてからもう一度押してください。")
     try:
-        run(dummy=dummy)
-        flash("最新のニュースに更新しました。")
+        run()
+        return jsonify(ok=True, message="最新のニュースに更新しました。")
     except Exception as e:  # 初心者向けに、原因を画面に出す
-        flash(f"更新に失敗しました: {e}")
-    return redirect(url_for("index"))
+        return jsonify(ok=False, message=f"更新に失敗しました: {e}")
 
 
 if __name__ == "__main__":

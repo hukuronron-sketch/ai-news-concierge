@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュースコンシェルジュ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AIニュースコンシェルジュ</h1>
+  <p class="meta" id="meta"></p>
+  <button type="button" id="refresh">更新する</button>
+  <p class="meta" id="refresh-note"></p>
+
+  <nav class="datenav" aria-label="日付の切り替え">
+    <button type="button" id="prev" class="sub">◀ 前の日</button>
+    <select id="date-select" aria-label="日付を選ぶ"></select>
+    <button type="button" id="next" class="sub">次の日 ▶</button>
+  </nav>
+</header>
+
+<main>
+  <div id="notice"></div>
+  <div id="daily"></div>
+</main>
+
+<footer>要約はAIが見出しと紹介文から作成しています。正確な内容は元記事でご確認ください。</footer>
+<script src="app.js"></script>
+</body>
+</html>
