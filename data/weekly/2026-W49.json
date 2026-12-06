@@ -1,0 +1,200 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "days_used": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "generated_at": "2026-12-06T21:51:39+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 6873,
+    "output": 1064
+  },
+  "top_topics": [
+    {
+      "title": "消費税減税法案をめぐる国会の攻防と日銀の動向",
+      "summary": "食料品の消費税減税関連法案の審議が参議院の委員会で行われ、与野党の間で議論が交わされています。一方で、黒田前日銀総裁は消費税減税がインフレを加速させ、追加利上げが必要になるとの懸念を示しました。",
+      "why_important": "日々の食費や買い物での負担、さらには金利や物価全般に大きな影響を与えるため",
+      "articles": [
+        {
+          "title": "参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85511",
+          "source": "NHK",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
+          "source": "NHK",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "黒田前日銀総裁 政権目玉政策に警鐘 「さらに利上げ必要に」 消費減税 インフレ加速も",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lZ2VDVGp4Q2RoZEYtcUJjMVJ1UE5FQ05JcEdod1ZTQXZqZzNJVU9vN2cwaDVkNWNTN0ZSRVk3cEVyaUVLRTk0MFllQXk1VFl1cnp5R2JrM1Z1c2U0WEE?oc=5",
+          "source": "福井新聞社",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "歴史的な円安の進行と為替・経済政策の行方",
+      "summary": "東京外国為替市場で円相場が一時161円台まで値下がりし、日米財務相会談などに注目が集まりました。その後、アメリカの雇用統計が市場予想を下回ったことで円高ドル安へと推移しています。",
+      "why_important": "海外旅行や輸入品の価格、留学費用などに直結するため",
+      "articles": [
+        {
+          "title": "日銀12月利上げへ最終盤、円安160円台が突きつける「物価2％定着」の宿題",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IcHRYTWZnMHptUkNfQ3psZUh6M0dnZ1NvTFlBTVpndmNlUnFMX1hMT29rOXRWUlY1Z1BQQjk4TWk2NTFpUkl0dDdUVjN4OUpfaFlqbzMzOFgtT3dheHJpcXJrX3NzeEZCUk9JOU1SVkxPWVll?oc=5",
+          "source": "BigGo ファイナンス",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "円相場 一時161円台 日米財務相会談に注目集まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85393",
+          "source": "NHK",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+          "source": "NHK",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "ガソリン補助金の縮小と国の経済・成長戦略",
+      "summary": "政府によるガソリン価格への補助金が段階的に縮小され、12月中にあわせて5円分引き下げられることになりました。また、政府は来年度からの5年間を集中投資期間とする成長戦略の実行計画案を固めました。",
+      "why_important": "日々の移動にかかる燃料費や今後の国の政策の方向性を把握するため",
+      "articles": [
+        {
+          "title": "ガソリン価格への補助 きょうから段階的に縮小 12月中に5円分",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de85335",
+          "source": "NHK",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "成長戦略実行計画案 “来年度から5年間を「集中投資期間」に”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86633",
+          "source": "NHK",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "先端半導体ラピダスの量産計画見直しとエヌビディア",
+      "summary": "先端半導体の国産化を目指すラピダスが、超高性能品の量産計画を再来年度以降で検討する方針に修正しました。また、米エヌビディアが内部統制に重大な不備があったとして報告書の提出を見送りました。",
+      "why_important": "国内の半導体産業や世界のAI関連市場の今後のスケジュールに影響するため",
+      "articles": [
+        {
+          "title": "ラピダス 量産計画見直し 超高性能品は再来年度以降で検討へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85689",
+          "source": "NHK",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+          "source": "NHK",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "相次ぐ大企業の賃上げと初任給の引き上げトレンド",
+      "summary": "ジャパネットホールディングスが正社員の月給15%引き上げと初任給の引き上げを発表するなど、賃上げの動きが広がっています。さらに、アシックスも大卒初任給を35万円に引き上げることを決定しました。",
+      "why_important": "来年以降の社会全体の賃金水準や就活生の初任給に大きく影響するため",
+      "articles": [
+        {
+          "title": "ジャパネットHD、正社員15%賃上げ AIなど専門スキル手当",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ?oc=5",
+          "source": "日本経済新聞",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "正社員の月給を平均15％引き上げ 新卒初任給は最大30万9800円に—ジャパネットホールディングス",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nRjRDTWVMMzEtejJBWEZWdFd1blQ3OUpBM0d5RHF2dzJuRXhOS0hENmpXNEVKc1BXdV9jdkx2eVlpUkVDbi1CU1Zxb28yQQ?oc=5",
+          "source": "HRzine",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "アシックス、27年入社の大卒初任給を35万円に 基本給10%増で報酬体系を強化",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zb3dnVmhqZ2JSTGRsaGVoczlsYmZGY3IxMmVsZEhpUThSODlmQlZtRGVweUM2aHNnaDAwYXFmZ2JZX1lyX19UYnhkYVYxWnU0VmRR?oc=5",
+          "source": "東京報道新聞",
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "students": {
+    "overview": "今週は奨学金の申請期限や返還支援、大学の学費に関するニュースが多く発表されました。経済的な負担を軽減するための制度や、大学側の特例措置などを早めに把握することが重要です。",
+    "points": [
+      "奨学金の二次採用におけるマイナンバーの最終期限は12月23日です",
+      "貸与型奨学金を継続するためには「奨学金継続願」の提出が必須です",
+      "進学先以外の大学に支払う「入学金二重払い」の軽減策は一部の大学に留まります"
+    ],
+    "articles": [
+      {
+        "title": "東海大、年内の特待生試験を新設 最大１２０人に入学金・授業料免除",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZY3A3Tk5xMU9ESnlvVmU3LUdUMm5LT0p0Vm9sZjRpWE1RNnR1dGt3TDZaT3V5RG1sdV9wSkkwRG83SHF3bzJmRmR0VGR4YkZfYWc?oc=5",
+        "source": "月刊私塾界",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "【奨学金の二次採用】12月23日がマイナンバーの最終期限、過ぎると「不採用」に。第二種奨学金の貸与月額は大学で月2万〜12万円",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yUEdXRGtaZ3ZyWW9mblZaNFJlRDhMMS1EMlNuc2JhNmpRM213ZDVBUUVQcWYzTnpQclRYWUtEa1IwWjNodFFBdngySkM?oc=5",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+        "source": "NHK",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "貸与型奨学金を借りる大学生、「奨学金継続願」を出さないと廃止に。1年分でいくら止まるのか一覧で確認",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40T3FuQm01UjV1ckM3eWxycFZaYmhHMWNjREhtNmduUDdJYkJPR2s0LXd1N0xsZTF2a3ZiYnZrMzBYREMwMENQSDJrcUNZZWdrMEI1OWV2LXoxR19JV1Fwa3V5Q1F0elpBZHk4VDNoNHBfaUtENHRNa21nNGl3eGM?oc=5",
+        "source": "Yahoo!ニュース",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  "job_hunting": {
+    "overview": "春闘に向けた賃上げの要求や企業の初任給引き上げが相次いで報じられています。また、AIを活用した選考や新しいサービスの登録開始など、就活スタイルも変化しています。",
+    "points": [
+      "アシックスが大卒初任給を35万円に引き上げるなど賃上げの動きが活発です",
+      "AI面接の導入が進む一方、選考におけるツールの使い方には注意が必要です",
+      "29年卒向けのオファー型就活サービス「OfferBox」の登録が1月4日から始まります"
+    ],
+    "articles": [
+      {
+        "title": "AIが面接官に 変わる就活に学生や企業は",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261203de85970",
+        "source": "NHK",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "アシックス、27年入社の大卒初任給を35万円に 基本給10%増で報酬体系を強化",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zb3dnVmhqZ2JSTGRsaGVoczlsYmZGY3IxMmVsZEhpUThSODlmQlZtRGVweUM2aHNnaDAwYXFmZ2JZX1lyX19UYnhkYVYxWnU0VmRR?oc=5",
+        "source": "東京報道新聞",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "新卒オファー型就活サービス「OfferBox」、2029年卒の登録を1月4日（月）より開始",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GelZ0YldXLVRweTA5WURmNW12cVVNbWZYcTB6NmpVaUFFZ0tlUXg4VHFfSG5oOWF5dmpFNXJ1OWg4TUNUdTNUdGlHalBkWWVmTkF2ckluSVMyVHJrbUlZQmVOdV9Nem1lUEtVTVJFWUY1QQ?oc=5",
+        "source": "Infoseek",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "AIで“ガクチカ”を盛った就活生の末路。「カナダ留学」も「リーダー経験」も嘘、入社後はPCも使えず",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ejdyZXhUT0pSUmlKUUhaOFpVbTJFV0dsclk3dFJwbWZZcjEzU1M2Wk4yeTNMaEw1ei1JWDRuUlRkUHFaMVRnemp4UHRFQjFRSVBudl9Bd0h0YlltVVo5elkzdWRuRElHMDBWbGI0X01sanB1bFdqNTF1WDlxMzg?oc=5",
+        "source": "Yahoo!ニュース",
+        "date": "2026-12-06"
+      }
+    ]
+  }
+}
