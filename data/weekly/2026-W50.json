@@ -1,0 +1,185 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "days_used": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "generated_at": "2026-12-13T22:05:35+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 10893,
+    "output": 1002
+  },
+  "top_topics": [
+    {
+      "title": "防衛費増額と安全保障3文書の改定",
+      "summary": "来年度からの5年間の防衛費を66兆3000億円程度とし、2031年度にGDP比約3％を目指す方針が固まりました。国の税金の使い道や今後の財政負担に直接関わる議論が大詰めを迎えています。",
+      "why_important": "今後の税負担や国の予算配分の見直しにより生活への影響が及ぶため",
+      "articles": [
+        {
+          "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+          "source": "NHK",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "防衛費60兆円台後半 2031年度にGDP3％程度の案を軸に調整",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
+          "source": "NHK",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
+          "source": "NHK",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "日銀の追加利上げと円安・株価の変動",
+      "summary": "日銀が12月会合で政策金利を1.5％へ引き上げる方針を固める一方、円相場は一時1ドル＝161円台後半へ値下がりしました。金融政策の変化や株価の急変動が経済全体に大きな影響を与えています。",
+      "why_important": "ローン金利や輸入品の値段、私たちの生活コスト全体に影響するため",
+      "articles": [
+        {
+          "title": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdVl5YTJzOEVBQTNJMk9YcW9sdk1DbFFobmswcVFzWlhVNlhhZUFiVWszbmNyaTFocEhxTzNiTGVZMmNtcVRfb2hqLXY3RDdJZ05ZMTh4ZERkNnBMN0d3Si15dVFodTJtZzNvODZXVHVaR0JOSlVuN2dtQ1R2LU0?oc=5",
+          "source": "Yahoo!ニュース",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "円相場 値下がり 一時1ドル＝161円台後半に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90366",
+          "source": "NHK",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "株価 2200円以上値下がり AI・半導体関連銘柄中心に売り注文",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+          "source": "NHK",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "食料品の消費税減税をめぐる国会論戦",
+      "summary": "会期末が迫る中、食料品の消費税減税関連法案の採決をめぐり与野党で激しい調整が行われています。高市総理は支援金対象の年収上限を480万円程度とする想定を示しました。",
+      "why_important": "日々の買い物における税負担や手取り額に直接関わる制度が決まるため",
+      "articles": [
+        {
+          "title": "迫る会期末 高市首相“支援金対象 年収上限480万円程度 想定”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87991",
+          "source": "NHK",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "消費税減税法案 与党“あす採決を” 野党応じず大詰めの調整へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261209de89322",
+          "source": "NHK",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "title": "アメリカFRBの利上げと米中首脳会談",
+      "summary": "米FRBがインフレ抑制のため0.25％の利上げを決定し、追加利上げの想定が示されました。さらにフロリダ州では今年4回目となる米中首脳会談が開催されます。",
+      "why_important": "為替や世界経済の動向を通じて日本国内の物価や金利に影響するため",
+      "articles": [
+        {
+          "title": "アメリカFRB 0.25%利上げ決定 インフレ抑制へ 2会合ぶり利上げ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261209de89307",
+          "source": "NHK",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+          "source": "NHK",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "AIの法整備とデジタル通貨の創設合意",
+      "summary": "政府の有識者会議がAI法改正に向けた安全確保措置の義務化を提言し、EUでは「デジタルユーロ」の創設が合意されました。先端技術のルール作りや新たな通貨の枠組みが大きく動いています。",
+      "why_important": "今後利用するAIサービスの安全性やキャッシュレス決済の仕組みが変わるため",
+      "articles": [
+        {
+          "title": "AI法改正で事業者に安全確保措置の義務化を 政府の有識者会議",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87949",
+          "source": "NHK",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
+          "source": "NHK",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "students": {
+    "overview": "大学の学費値上げや奨学金返済支援の動きが相次ぐ中、大学の成績や学びの成果を就活で証明する新しい政府指針が示されました。また、インフルエンザの流行拡大や個人情報の漏えいリスクにも注意が必要です。",
+    "points": [
+      "関学大や慶大など私立大学で学費引き上げの動きが相次ぐ",
+      "大学の学修成果を3月までに証明し就活で活用する新指針",
+      "インフルエンザの患者数が複数の道県で増加し注意が必要"
+    ],
+    "articles": [
+      {
+        "title": "【独自・第一報】関学大全学部で学費値上げ 年額４万５千円〜６万９千円引き上げ 27年度入学生から",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1Yi1KNW45RnVpWHZsNkVVVkhyZUZER0VhZEM3NndlS1QzdVdfNDJtdDRZWF9CN0ZFNURNSVNzRVU3OEZoMnfSAU5BVV95cUxOXzZUaUQtQTN0cXNIY0ZoSkg2elpMNEh0SnpaTU5mXzA4ZU5wZnpucTE0dTVnVC1tRjZnSTNxTWphdTNSSDlxSVQzMGg1N3c?oc=5",
+        "source": "関西学院大学新聞",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "学生の学修成果、3月までに大学が証明 就活での活用へ政府新指針",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBc2JjYVh2VEhENENtdjFDdG5GOFNSa3I5OXBlcGtUbnpuWi1OT01SSVVRR0pMVFZtNVEtQzZoUWdtbnJJTDMxWmhWTE1zbHJBMUlnN2tkd1FzTWdCQ2pJTHp2aHppRFZQWlExbw?oc=5",
+        "source": "日本経済新聞",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "インフルエンザ8道県で1医療機関あたり30人超 増加続く",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90251",
+        "source": "NHK",
+        "date": "2026-12-12"
+      }
+    ]
+  },
+  "job_hunting": {
+    "overview": "政府が就職活動の公式な内定日を3か月前倒しして7月1日以降とする方向で調整を進めており、スケジュールへの影響が議論されています。初任給の引き上げや賃上げ要求の動きも活発です。",
+    "points": [
+      "大学3年次の夏以降を見据えた就活日程の3か月前倒し調整",
+      "アシックスやジャパネットなどで初任給引き上げの動きが加速",
+      "2028年卒の11月下旬時点の内々定率は30.2％を記録"
+    ],
+    "articles": [
+      {
+        "title": "【2028年卒就活生】11月下旬時点の内々定率は30.2％ 理系では前年比マイナス11.5ポイントの29.2％に 学情調査",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZTDI4RE9IeWZwVXVFN0hSVEhyMVVsMFVXNEdIOC1PV09kZGM5YmlqakVOSE1Bb1Iza3ZLSlk3N1VlSW82MGZfS0NhZFc2UUt4WFFKTUlQWDlTeXViT1NjUGEzT20wNHdC?oc=5",
+        "source": "J-CAST ニュース",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "就活日程3ヵ月前倒し 政府調整 大学生、学業に支障懸念",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZHJkQkkwQ25CanJqSkQ0STJ0MUg3QVN6ZUttNVNVUW5uNkNFYmd3S1djaDcwVWJsM2dLeG9CLWx0b2JiZkg0VmNXTkxvbzBVVGVWYmNjUlRoc3BZSVNzelM2b19icjYyV2tqWGJDU2xQbEVRTnp2Vg?oc=5",
+        "source": "聖教新聞",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "大学生就職活動の内定日 \"3か月前倒し\" 政府調整 7月1日以降に",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90184",
+        "source": "NHK",
+        "date": "2026-12-12"
+      }
+    ]
+  }
+}
