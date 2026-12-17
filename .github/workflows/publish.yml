@@ -1,0 +1,45 @@
+# 画面（web フォルダ）を変えたときに、AIを呼ばずにページだけ公開し直す設定
+name: 画面だけ公開し直す
+
+on:
+  push:
+    branches: [main]
+    paths: ["web/**", "build_static.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 道具をインストール
+        run: pip install -r requirements.txt
+      - name: 公開用ページを作る（保存済みのニュースをそのまま使う）
+        run: python build_static.py
+        env:
+          GITHUB_ACTIONS: "true"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
