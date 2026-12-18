@@ -1,0 +1,323 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "日銀１．５％に利上げ 物価上ぶれ警戒 ３７年ぶり年３回",
+        "summary": "日銀は物価の上振れリスクに対応するため、政策金利を1.5％へ引き上げました。年3回の利上げはバブル経済期の1989年以来、37年ぶりとなります。",
+        "why_important": "住宅ローンや奨学金の返済額、預金金利が変わる可能性があるため",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSnk4bWNfSnBIVFdoNU8wRzF4cjFiN1RMRXppcV8xTmRsNUxZdHFDdVBQVGhRRTlubXVscXZoZHFmdTNpRTQ3dWEwdThGZHFoMzllS2ZIX19OVVdR?oc=5",
+        "source": "朝日新聞",
+        "published": "2026-12-19T05:00:00+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "政府 安保3文書決定 理解得ながら防衛力整備の考え",
+        "summary": "政府は今後5年間の防衛費を66兆円規模とする新たな安全保障関連の3文書を決定しました。防衛力の抜本的な強化を目指す方針を打ち出しています。",
+        "why_important": "将来的な増税や社会保障費への影響が懸念されるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261219de94110",
+        "source": "NHK",
+        "published": "2026-12-19T04:50:10+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+        "summary": "北海道東方沖でマグニチュード7.4の地震が発生し、気象庁は「北海道・三陸沖後発地震注意情報」を発表しました。周辺地域で巨大地震への警戒が必要です。",
+        "why_important": "現地の生活や交通網、防災計画に直結する重要な情報であるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+        "source": "NHK",
+        "published": "2026-12-19T02:23:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": [
+            "自然"
+          ]
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "高市首相“電気ガスの支援延長 ガソリン価格春先まで175円に”",
+        "summary": "政府はこの冬の電気・ガス料金の支援を来年3月まで1か月延長します。またガソリン補助金の基準価格を維持し、春先まで価格高騰を抑える方針です。",
+        "why_important": "生活費やアルバイト先への通勤コストに影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261218de94020",
+        "source": "NHK",
+        "published": "2026-12-18T23:13:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "就活開始、3カ月前倒し 卒業1年前の3月から",
+        "summary": "今後の就職活動の開始時期が、卒業1年前の3月からと3か月前倒しされることが報じられました。就活スケジュールの変化は学生生活に大きく影響します。",
+        "why_important": "大学での研究や単位取得のスケジュールを見直す必要があるため",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE9HN0E4LUJqaFRTWXhKNUp0OWlDT2lUcE94Rm9kdHFxZ0hzb0cwSGhoMXdEWjhZb0txOHFPZU93eW5OemlyMmplaElhbGRRcWVQckxCbGVaeDlncUQ1U1hkamtNbkg2UXVxbzJkTU5HdGd4SnNQM3Nxb01jWVNrazhNS0xaY0c2?oc=5",
+        "source": "北海道新聞デジタル",
+        "published": "2026-12-18T22:42:21+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "介護サービス自己負担2割の対象拡大で最終調整 厚労省",
+        "summary": "厚生労働省は、65歳以上の高齢者が利用する介護保険サービスについて、現行1割の自己負担を2割に引き上げる対象を拡大する方向で最終調整しています。",
+        "why_important": "将来の社会保障負担や世帯の生活設計に影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261218de93984",
+        "source": "NHK",
+        "published": "2026-12-18T20:06:00+09:00",
+        "tags": {
+          "industries": [
+            "医療・製薬"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "高校生に、月3万円の奨学金を。",
+        "summary": "高校生を対象とした月3万円の奨学金支援に関する情報です。教育費の負担軽減や学びの機会確保に向けた支援策となっています。",
+        "why_important": "進学費用や学生生活の経済状況を左右するため",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMnk4bmNDUVdwU08zWmJQbEMzZjFDdzNFSFl3aFM4U2FCbEhOWTItXy1Iamo5bzlZNlhGMGoza2Mwc09YUG5DeHNGQ3JHZERpNjlFX2Fadmg?oc=5",
+        "source": "コングラント",
+        "published": "2026-12-18T23:22:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "就活生がAIに相談した企業ランキング2026、1位サイバーエージェント・2位JAL・3位NTTデータ ― 夏インターンは6月、早期選考は10月がピーク【AI就活相談レポート 2026年 年間版】",
+        "summary": "就活生がAIを活用して企業研究を行う動きが加速しており、ランキングやインターン時期の情報が公開されました。早期選考のピークは10月となっています。",
+        "why_important": "効率的な企業選びと選考対策の目安となるため",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxdFEzYzYxb3pnNklWUkg0SmlrSklrYnFDVzdWYXBBOUFTWGtHaTd0X1FnNUJfTkF3cVVxcDhUYXVXa2FPc1BDM3F1Wm5SWktYd21QRXhlRHRRbG1DZktQUnNUb3JIYXNGMUthVHUxLTMyZw?oc=5",
+        "source": "Infoseek",
+        "published": "2026-12-19T04:15:21+09:00",
+        "tags": {
+          "industries": [
+            "IT",
+            "運輸・物流"
+          ],
+          "hobbies": [
+            "テクノロジー"
+          ]
+        }
+      },
+      {
+        "title": "全トヨタ労連 7年ぶりに具体的なベア要求水準示す方針案",
+        "summary": "全トヨタ労連が来年の春闘に向け、7年ぶりにベースアップの具体的な要求水準を示しました。物価上昇分として2.5％を最低ラインとして掲げています。",
+        "why_important": "初任給や業界全体の賃上げ水準の目安になるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261218de94006",
+        "source": "NHK",
+        "published": "2026-12-18T21:23:18+09:00",
+        "tags": {
+          "industries": [
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "アバター相手は意外と話しやすい？新卒採用を中心に広がる「AI面接」を体験してきた",
+        "summary": "新卒採用でアバターなどを活用した「AI面接」が広がっています。AIとの対話は緊張せず話しやすいという声もあり、新たな選考体験として注目されています。",
+        "why_important": "選考の形式が変化し、対策方法が変わる可能性があるため",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yV0V5c3BVbmRCd2x3ME1MV2tMY3JUSjNtU2xHVll5N25iSy1PaXA4R3VvSGR0X0dMcUNsMVRnY1lVeFVTTzM5Zm5QTkcwUm1pTUlDMUVR0gFbQVVfeXFMTV8zbGRmMXBpNVZVMjFSUE9tUy0wZGQwYnJaSElxMzl2ZjNHcHhJYWxmMjBWTXFVeElRRTRqalpVREV5RDMyTlZ5ck5EZTRxeUJjUFJ4U2FldU56cw?oc=5",
+        "source": "ウォーカープラス",
+        "published": "2026-12-18T19:32:37+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": [
+            "テクノロジー"
+          ]
+        }
+      },
+      {
+        "title": "インフラ輸出戦略を改定へ“2030年の受注額目標を50兆円に”",
+        "summary": "政府は2030年のインフラ輸出受注目標を5兆円上乗せし、50兆円にする方針です。海外事業を展開する商社やメーカーの注力領域となります。",
+        "why_important": "グローバルに展開する業界の採用や成長性に関わるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261218de94018",
+        "source": "NHK",
+        "published": "2026-12-18T21:49:37+09:00",
+        "tags": {
+          "industries": [
+            "商社",
+            "インフラ",
+            "不動産・建設"
+          ],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止",
+      "summary": "カバヤ食品は外部からの不正アクセスを受け、製品の出荷業務を停止しました。システムのセキュリティ対策の重要性が改めて浮き彫りとなっています。",
+      "why_important": "消費者への商品供給や企業の運営リスクを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94095",
+      "source": "NHK",
+      "published": "2026-12-19T00:05:04+09:00",
+      "tags": {
+        "industries": [
+          "食品"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出",
+      "summary": "ファミリーマートの店頭印刷サービスが不正アクセスを受け、約36万件の印刷データが漏えいしたおそれがあると発表されました。",
+      "why_important": "身近なサービスのセキュリティリスクを認識するため",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYzhvWktYQVdVdjJ2c1VRaTJqSUJjenhjcEFjRjRieE15TjUwcE16d3VHMmF0bWk2dW5aOFdiUUJaeTdkYmlZTWtqb2RlbFJnTGE5eW9iYmVoVnhfMGlDMHhBZ2lSd3daeDM2SQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-18T22:06:30+09:00",
+      "tags": {
+        "industries": [
+          "小売"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "コナミ通販サイトに不正アクセス 個人情報流出のおそれ",
+      "summary": "コナミデジタルエンタテインメントの通販サイトが不正アクセスを受け、個人情報が流出したおそれがあることが発表されました。",
+      "why_important": "利用しているサイトの安全性に関わるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93976",
+      "source": "NHK",
+      "published": "2026-12-18T20:08:13+09:00",
+      "tags": {
+        "industries": [
+          "エンタメ"
+        ],
+        "hobbies": [
+          "ゲーム"
+        ]
+      }
+    },
+    {
+      "title": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
+      "summary": "年末恒例のNHK紅白歌合戦の出場歌手と曲目が発表されました。今年の音楽シーンを象徴するラインナップが公開されています。",
+      "why_important": "年末の文化動向やトレンドを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93588",
+      "source": "NHK",
+      "published": "2026-12-18T17:04:00+09:00",
+      "tags": {
+        "industries": [
+          "エンタメ"
+        ],
+        "hobbies": [
+          "音楽"
+        ]
+      }
+    },
+    {
+      "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開",
+      "summary": "企業40社が参加する「ノエトラ」が、自律的にロボットを動かすための高性能な日本語言語モデルを公開しました。フィジカルAIの開発が前進しています。",
+      "why_important": "将来のロボット技術やAIの進化を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+      "source": "NHK",
+      "published": "2026-12-18T17:39:00+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "メーカー"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "インフルエンザ前週から横ばい 6県で1医療機関あたり30人超",
+      "summary": "インフルエンザ患者数が前週から横ばいとなっており、一部の県では警報が出るなど注意が必要です。冬の健康管理が求められています。",
+      "why_important": "試験期間中の健康維持のために情報を把握するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93753",
+      "source": "NHK",
+      "published": "2026-12-18T16:53:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "健康"
+        ]
+      }
+    },
+    {
+      "title": "ドブネズミを根絶 小笠原・平島",
+      "summary": "小笠原諸島の無人島・平島で4年間にわたるドブネズミの根絶活動が完了しました。希少な小鳥の個体数回復が期待されています。",
+      "why_important": "環境保護の取り組みを知るため",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fYXRodnozU1BRSkNva1B4eS1LN1VqNnlqVk9IaUhBQlhvZlhBS1JrenFYdU9FVXhrd0hYWlhIYk90T2QwWnRhR3NTeFYtaGF6?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-18T21:54:46+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "2027年「国際園芸博覧会」 日本政府の出展内容を発表",
+      "summary": "2027年に開催される国際園芸博覧会の日本政府出展内容が発表されました。伝統技術や自然をテーマにした展示が行われます。",
+      "why_important": "未来の大型イベントの動向を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93934",
+      "source": "NHK",
+      "published": "2026-12-18T19:25:36+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "旅行"
+        ]
+      }
+    },
+    {
+      "title": "天皇ご一家 NHK交響楽団 創立100周年公演を鑑賞",
+      "summary": "天皇皇后両陛下と愛子さまがNHK交響楽団の創立100周年記念公演を鑑賞されました。歴史ある音楽団体の節目となる公演です。",
+      "why_important": "文化的なニュースを把握するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94086",
+      "source": "NHK",
+      "published": "2026-12-19T00:07:36+09:00",
+      "tags": {
+        "industries": [
+          "エンタメ"
+        ],
+        "hobbies": [
+          "音楽"
+        ]
+      }
+    },
+    {
+      "title": "縁起物“さくら貝”で応援 石川・七尾駅でJR社員 受験生や就活生にお守り配布",
+      "summary": "石川県の七尾駅でJR社員が受験生や就活生に対し、縁起物の「さくら貝」のお守りを配布しました。地域で合格や採用を応援する取り組みです。",
+      "why_important": "温かい地域交流の話題として知るため",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yREJQcDVEcWVjVF9YNVFKS3F0TXZ0Vm9iNnE4enNnVFFOUm9KTGZmSXlsT1ZLamUxa3pCVlNISHNGcUFKdXlkeVdTcw?oc=5",
+      "source": "TVer",
+      "published": "2026-12-18T23:19:57+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": []
+      }
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "tokens": {
+    "input": 11226,
+    "output": 2248
+  },
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:25:00+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
