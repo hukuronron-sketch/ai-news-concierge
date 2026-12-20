@@ -1,0 +1,191 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "days_used": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "generated_at": "2026-12-20T21:38:49+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11460,
+    "output": 953
+  },
+  "top_topics": [
+    {
+      "title": "食料品の消費税が1％に減税",
+      "summary": "食料品の消費税率を来年4月から2年間、8％から1％に引き下げる関連法が参議院本会議で可決・成立しました。消費税導入以降で初となる税率引き下げとなります。",
+      "why_important": "毎日の食料品の買い物の税負担や、今後の国の税制方針に直接影響するため",
+      "articles": [
+        {
+          "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+          "source": "NHK",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "食料品の消費税減税関連法 異例の逆転可決で成立 8％から1％に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
+          "source": "NHK",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "title": "日銀が今年3回目の追加利上げ",
+      "summary": "日銀は物価の上振れリスクに対応するため、政策金利を1.5％へ引き上げました。年3回の利上げはバブル経済期の1989年以来、37年ぶりとなります。",
+      "why_important": "住宅ローンや奨学金の返済額、預金金利が変わる可能性があるため",
+      "articles": [
+        {
+          "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+          "source": "NHK",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "日銀 金融政策決定会合2日目 利上げを決定か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+          "source": "NHK",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "日銀１．５％に利上げ 物価上ぶれ警戒 ３７年ぶり年３回",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSnk4bWNfSnBIVFdoNU8wRzF4cjFiN1RMRXppcV8xTmRsNUxZdHFDdVBQVGhRRTlubXVscXZoZHFmdTNpRTQ3dWEwdThGZHFoMzllS2ZIX19OVVdR?oc=5",
+          "source": "朝日新聞",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "政府が新たな安保3文書を決定",
+      "summary": "政府は今後5年間の防衛費を66兆円規模とする新たな安全保障関連の3文書を決定しました。防衛力の抜本的な強化を目指す方針を打ち出しています。",
+      "why_important": "将来的な増税や社会保障費への影響が懸念されるため",
+      "articles": [
+        {
+          "title": "非核三原則「例外」明記見送り 安保３文書、自民慎重論に配慮―政府調整",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByYm5LNjBZbXh0MktRT3puWF9TampCVWY3elNjdGtqam1tMEhXQVFNMkFBS3BwM0JRV243WkJxbmRPWm9zc2F4dW95VUQwYm9CYVloZkt2MDFEMzRvMG5wVWoxbw?oc=5",
+          "source": "時事ドットコム",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "安保3文書 与党詰めの調整 合意すれば あす閣議決定方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+          "source": "NHK",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "安保3文書改定 自民と維新の作業チームが合意 18日閣議決定へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+          "source": "NHK",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "電気・ガスの支援が3月まで延長",
+      "summary": "政府はこの冬の電気・ガス料金の支援を来年3月まで1か月延長します。またガソリン補助金の基準価格を維持し、春先まで価格高騰を抑える方針です。",
+      "why_important": "生活費やアルバイト先への通勤コストに影響するため",
+      "articles": [
+        {
+          "title": "高市首相“電気ガスの支援延長 ガソリン価格春先まで175円に”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94020",
+          "source": "NHK",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "高市首相“電気ガスの支援延長 ガソリン価格春先まで175円に”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94020",
+          "source": "NHK",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "EV購入補助が来月から再び対象へ",
+      "summary": "先月終了したEVを購入する際の補助について、政府は来月に新車登録する車から再び補助の対象とする方向で最終調整に入りました。来年度に入ってから申請を受け付け、さかのぼって支弁する方針です。",
+      "why_important": "電気自動車の購入価格や自動車メーカーの販売動向に影響を与えるため",
+      "articles": [
+        {
+          "title": "EV購入補助 来月登録車から再び対象で最終調整 最大78万円軸に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90717",
+          "source": "NHK",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "students": {
+    "overview": "大学の学費値上げや奨学金の利率上昇に関するニュースが相次ぎ、教育費や返済負担への関心が高まっています。また、就活スケジュールの前倒しに伴い、学生生活への影響を心配する声も聞かれます。",
+    "points": [
+      "慶大や広島大学などでの学費値上げや改定の動きが広がる",
+      "奨学金の利率引き上げや返済額の増加に不安の声",
+      "就活の早期化により、アルバイトや生活設計の見直しが必要に"
+    ],
+    "articles": [
+      {
+        "title": "広島大学が学部留学生の授業料15％値上げ 2028年度から",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02UkhFYV9PMjN5YUwzSjloU200M1hTSjBVVkM3aml0d3Q1V1lLVEtPRGl3Wkd0dDVTU1ZfY2RKRkJhSEVPRVpn?oc=5",
+        "source": "大学ジャーナルオンライン",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "慶大 27年度学費 平均3.9％上昇 スライド制で他私大との差広がる",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBick0zcUo0aVZQUjZmbGpoZGxXTVFkUnFHSjNEcDN1RjBGeXdxRlIzaGtkb1g1bFA5bWVHU0JYUjc4TzIwRnQzRjdWX1VzaVlV?oc=5",
+        "source": "慶応塾生新聞",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "就活解禁３か月前倒し、現実に合わせ「３月選考・７月内定」に…現在の大学２年生から適用",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XNHllY1FWN2F6dC01ZnRobUxiN0c4OFdfQXNTSkg4TDR3SlRMa0pRN0NERU9pSE1sU0Z5Tzc2bWRUZmllQThBZGZrRUFocmNaSkpocXRvREdmYjhGeEVIUlFBY0g?oc=5",
+        "source": "読売新聞",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "日本学生支援機構の奨学金利率が上昇 学生に想定外の返済負担",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fUmlDVGY4cW1GOHcyZGJXNlQwVFlOOEY5UEdSRWZPN1dBM2o5cjV5Y0Y2dDlVZGc4LWlhMTRVQnQwcmcwbTEzZk90UFA1UU4y?oc=5",
+        "source": "Yahoo!ニュース",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  "job_hunting": {
+    "overview": "政府が採用選考を大学3年の3月から開始する新しい指針を正式に公表し、スケジュール前倒しへの対応が急務となっています。一方で、AI面接やスカウトの活用といった新しい選考手法も一層広がっています。",
+    "points": [
+      "29卒からの就活ルール前倒しでスケジュールと対策が変化",
+      "AI面接やスカウト型採用、AIを活用した企業研究の定着",
+      "不動産業界での内定取り消しなど景気の影響も一部で見られる"
+    ],
+    "articles": [
+      {
+        "title": "新卒採用「スカウト活用」5割超 企業から学生にアプローチ",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVTlNS2JXcXJTQWhqSVBTdTFBbExVY3R6TFdQSGdlZDEyZVU4TDAySklvVU91UzlSUTctUkloWXE3WV9YYUxMM3huY1hlaFpvZGFvVUE2eFRtUEhOU1F3eUxJUU1XTFNjNEhpQg?oc=5",
+        "source": "日本経済新聞",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "【約2人に１人が肯定的⁉】AI面接に対する就活生の印象に関する実態調査",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mbkl2RjVETFk2VTlFazJVT3RhejhBaG1NN3A4UTZuWE1oQ2ZPdVZGSnloV3pTQ2FzQXRPVVl3VW1hdTlkeFFrWHliS3FSRlMtVHZaaEZXLTB3MlVGeURKUzFQSWdsU3F2dElGTg?oc=5",
+        "source": "HRプロ",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "中古・リノベ住宅の「ツクルバ」、新卒採用３３人の内定取り消す方針…「不動産市況停滞で収益獲得できない」",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RNW1sSnp1WnNsMjY4Mi1wT2JBOVVqcHBhVDBwUkNOR2lWTGg3eEQtVE5hNGFPelFLZ3VnQi14OGdscFI0ODFuTHdYNlZGLUJCUUE3NGJmQjl5M0NRNFZaN2ZfRXF2UWRVNnpkWW93SVNGenNheTFyY2cyZm9kVlk?oc=5",
+        "source": "Yahoo!ニュース",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "29卒からの就活ルール前倒し、結局変わるのは何？ 採用企業への影響は理系推薦にあり！？ #エキスパートトピ",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMHZmN0xKWnI0ZHhMNm5XLUpWNTRHZDM0UFdFOWxBVnZldDVEQ01EakpXXzV4TWNpSGRta2lQUjFOODYzZkU2d2ZTNlJSWEFjWW9qc2ZFOXg2aE1Ia0N3OXZ5V2R6b1pMckdfYzdVZnduOXRyNk0yNWFtQzN0ZTFnZTZXckFwSWpp?oc=5",
+        "source": "Yahoo!ニュース",
+        "date": "2026-12-15"
+      }
+    ]
+  }
+}
