@@ -1,0 +1,336 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "来年度予算案 過去最大の総額150兆円超で調整",
+        "summary": "政府が来年度予算案の一般会計総額を150兆円を超える規模とする方向で調整に入りました。税収の伸びを踏まえつつ、新たな国債発行額は40兆円程度に抑える方向で調整が進められています。",
+        "why_important": "国の財政支出や今後の税制・経済政策の規模を決める基本方針となるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
+        "source": "NHK",
+        "published": "2026-12-21T16:57:00+09:00",
+        "tags": {
+          "industries": [
+            "金融",
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "政府 「パワーGX戦略」を決定 原子力や再エネ活用強化へ",
+        "summary": "政府はエネルギーの安定確保に向けた「パワーGX戦略」を決定しました。次世代型原子炉への資金供給を強化する法改正や、洋上風力発電の整備を促す地域の指定などを進めていきます。",
+        "why_important": "今後の日本のエネルギー政策や電力供給の仕組みに直接影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261221de95316",
+        "source": "NHK",
+        "published": "2026-12-21T19:07:00+09:00",
+        "tags": {
+          "industries": [
+            "インフラ"
+          ],
+          "hobbies": [
+            "自然",
+            "テクノロジー"
+          ]
+        }
+      },
+      {
+        "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
+        "summary": "EU加盟国はEVの公共調達などでEU製を優遇する措置の導入を目指していますが、意見が折り合わず年内の合意は見送られました。域外生産の日本車は優遇対象外とする方向で調整されています。",
+        "why_important": "日本の自動車メーカーの欧州市場における販売戦略に影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
+        "source": "NHK",
+        "published": "2026-12-22T06:14:02+09:00",
+        "tags": {
+          "industries": [
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害",
+        "summary": "コンビニで受け取れる大学の証明書システムが不正アクセスを受け、9大学で最大12万人分の個人情報が流出しました。NTT西日本はほかの大学も狙われていた可能性があると指摘しています。",
+        "why_important": "自身の大学の証明書発行サービスや個人情報の安全性に関わるため",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sa1ZfN3FVX0Z5bGZFY01mckotU04xZnBfUTZNaGJ5ZHN2QTFwRjYzRVlFZ0NDMVV1ZWx6Q09ibWVCUVlfdFJhUVdpb1FlbWdDcjRfUFNwOFN6bTJDVHAyd2ItTGlXVjVUZWF2TEp6STZpUWg3SzR30gF8QVVfeXFMUHkxWjl3eXR0b0VNWmg5VEhjaEZhOHRNY3Y4VFh1dTBfNl9FdGxuNVBVRUZGS0M4UGFJN0d6aWJfek1jdmRJNkdVT0xydDJvNDByRkpKT0VCS0w1WHhEZEtXcHFGMlVnUEFmek13MExtQm9sWXRIdmhGS0kwVw?oc=5",
+        "source": "Infoseek",
+        "published": "2026-12-21T17:14:34+09:00",
+        "tags": {
+          "industries": [
+            "IT"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "「勤務間インターバル」義務化の案示す 厚生労働省",
+        "summary": "厚生労働省は、勤務と勤務の間に一定の休息時間を設ける「勤務間インターバル」について、現在努力義務となっている制度を義務化へ格上げする案を示しました。",
+        "why_important": "将来社会人として働く際の労働時間や休息のルールが変わるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261221de95373",
+        "source": "NHK",
+        "published": "2026-12-21T21:06:02+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
+        "summary": "すかいらーくホールディングスは、短い時間でも働くことができる正社員の制度を2027年3月から導入することを決めました。短時間の勤務を希望する主婦層などの採用を見込んでいます。",
+        "why_important": "アルバイトや短時間勤務を希望する際の働き方の選択肢が広がるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
+        "source": "NHK",
+        "published": "2026-12-22T00:14:08+09:00",
+        "tags": {
+          "industries": [
+            "小売"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "教員の性暴力、遠い解決 なり手不足で質低下も影響か 小学校で習う漢字書けず採用合格も",
+        "summary": "性暴力や性犯罪で懲戒処分などを受けた公立学校の教員は昨年度321人に上り、過去最多となりました。教員のなり手不足や質の低下が背景にあるのではないかと懸念されています。",
+        "why_important": "教育現場の労働環境や教員採用のあり方に大きな影響を与えるため",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54RGRFWjBKRDdXdGtUdHQtS0lHZjR5cVB0VWQ5eGZuTFNUalZCN0E4cGY5UTBCOUszNHNQZUNyTG1FMWtIVkFxZFBzZE5qOVM2cFp2Ym9tZ0twUFQ1T2c3NHFtWTh5SW9tRmplVGhuSDFMUGE0Z1E?oc=5",
+        "source": "産経ニュース",
+        "published": "2026-12-21T21:30:35+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "2029年卒から就活が3か月前倒しへ。大学生はどう向き合う？就活の早期化と大学生活の過ごし方【MICEキャリアナビ】",
+        "summary": "2029年卒の学生を対象とした就職活動の時期が3か月前倒しされる動きが出ています。就活の早期化に伴い、大学生活の過ごし方やスケジュール管理への影響が注目されています。",
+        "why_important": "自身の就活スケジュールや大学生活の計画を大きく見直す必要があるため",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sTGRZWmxNLWN3b3ZCMVFEZnNMWmlNRmNiQU1xVzRiTHV4VUJXWE5xMFNKbmxZcmdoVDBGcVVXZEtlYWlBeFlveVVZZi0?oc=5",
+        "source": "MICE TIMES ONLINE",
+        "published": "2026-12-22T06:02:35+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "高市首相、インフレ上回る持続的な高水準賃上げを企業に要請",
+        "summary": "高市首相は、インフレ率を上回る持続的な高水準の賃上げを企業に要請しました。中小企業の環境整備を重視しつつ、実質賃金の増加定着を目指す方針を示しています。",
+        "why_important": "来春以降の企業の初任給や賃上げの動向を左右する目安になるため",
+        "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNanNNT2UwVE1UTGVzM3YyR0dNNjllWnZmWk1RWlctUWhHT1duRHVrSEtBMGdOcTI4b2RhUlpyWk1FUzctd3lDQnVudi16RmZiOFNFR210dFk0QXg3T0RtbVdRbjNwb1FjZFNJYk9aS2dYSUZ4ejFzMUJOSjJDV2lSRERfX3FhRFZURzVEb3NrM1VvOFMtV3VJS1pFQThaaXhSN2xnS3JZZFV3d0NhMTBveHJKaUl1UHVGdk14WW9QU0lPYnpFcnVUUFpOMG5XMHFDdS1QNmpBY2tCNVJQTGZKNlFfUS11MFdsUlAweGtWNVZkUm9ZMmNOM1BOTlk0TDhnVlpRN1JlNG9MeXVhbUJwWG95YWRFcFdvQm9raE5pNHdvWWNvY1ZRa1pYeko4bXJGeU9HRmlvY245T1JMRVE4bEJiOFoxT0ctekxPMXJiRVVBa2hxcnJPSnQ4VFJNNk04QVVyZ2FTdmNBMFlna1lxdnlZenZBd1FDNkJjSEh6d1BJR3AxX3pFbkxFRzBaNVJvdVJV?oc=5",
+        "source": "アラブニュース",
+        "published": "2026-12-22T01:41:53+09:00",
+        "tags": {
+          "industries": [
+            "金融",
+            "メーカー",
+            "商社"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "就活でもファンミーティング カルビーはSNS投稿可、親も参加で企業理解を促進",
+        "summary": "カルビーがSNS投稿を可能にしたファンミーティング形式の就活イベントを導入するなど、学生の企業理解を促進する新しい試みが広がっています。親の参加も促すなど工夫が見られます。",
+        "why_important": "志望企業の新しい選考スタイルや企業理解の機会を知る手がかりになるため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pQmltVml0SEROWEI0Z0RXNGhkTHBGdzByNTdIUi1ncTFKZ05JRGNEaEc0TlQ2a1VqdzBMNUh5SXlkWU0yNE9XS3NHUFZLaWhKMUtfcFpHdGVzU1NneVZJSm5iQzBFa2t1Q0dMRA?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-22T05:00:00+09:00",
+        "tags": {
+          "industries": [
+            "食品",
+            "マスコミ・広告"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "大和証券、２７年も賃上げ５％ ６年連続、インフレ見据え",
+        "summary": "大和証券グループ本部は、2027年も5％の賃上げを実施する方針を固めました。インフレ局面を見据え、6年連続での高水準な賃上げによって優秀な人材の確保を狙います。",
+        "why_important": "金融業界や大手企業の給与水準や採用時の待遇の参考になるため",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUTI1SE43Y19uQmQzZGx1U1pzVmN3ZmFLVTRsdGNfai0tVV9fTUNDWmNjRlZQY25RR1ZhalZNMDZfSTBvY2wydVZDdWJvcUpIaTVsVWk0OVBoQXIyOWc?oc=5",
+        "source": "新潟日報",
+        "published": "2026-12-22T00:00:00+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "大和証券 地銀提携で地方の貯蓄から投資の動きをサポート",
+      "summary": "大和証券グループ本社の社長はインタビューで、物価上昇に対する資産防衛の観点から地方でも投資ニーズが高まっていると述べました。地方銀行との提携を通じて貯蓄から投資への流れをサポートします。",
+      "why_important": "地方銀行や証券業界の地方におけるビジネス展開の動きを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95367",
+      "source": "NHK",
+      "published": "2026-12-22T06:27:19+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見",
+      "summary": "日本の月面探査機「SLIM」の観測データを分析した結果、地下のマントルに由来する岩石が発見されました。月の成り立ちの解明につながる貴重な科学的成果として注目されています。",
+      "why_important": "日本の宇宙探査の最新成果や天文学の発展を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95411",
+      "source": "NHK",
+      "published": "2026-12-22T06:25:08+09:00",
+      "tags": {
+        "industries": [
+          "メーカー"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
+      "summary": "牛乳の消費低迷を受けて長く保存できる脱脂粉乳の在庫が大幅に増加しています。農林水産省や業界は在庫削減に取り組むとともに、年末年始の牛乳の消費拡大を呼びかけています。",
+      "why_important": "乳製品の価格や酪農家の経営状況への影響を把握するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
+      "source": "NHK",
+      "published": "2026-12-22T06:16:12+09:00",
+      "tags": {
+        "industries": [
+          "食品",
+          "小売"
+        ],
+        "hobbies": [
+          "料理"
+        ]
+      }
+    },
+    {
+      "title": "防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ調整",
+      "summary": "防衛省は宇宙空間での安全保障分野の能力向上を図るため、他国衛星の状況を把握する衛星を2027年2月に打ち上げる方向で調整しています。成功すれば防衛省・自衛隊が直接運用する初の衛星となります。",
+      "why_important": "国の防衛政策や宇宙関連技術の動向を把握するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95431",
+      "source": "NHK",
+      "published": "2026-12-22T05:28:21+09:00",
+      "tags": {
+        "industries": [
+          "公務員"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
+      "summary": "関西の経済界代表団が中国・北京を訪問し、経済政策を統括する何立峰副首相と会談しました。レアアースを含む軍民両用物品の輸出規制の緩和などを求める要望を伝えています。",
+      "why_important": "日中間の貿易や関西経済圏の動向を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
+      "source": "NHK",
+      "published": "2026-12-22T05:25:12+09:00",
+      "tags": {
+        "industries": [
+          "商社",
+          "メーカー"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "JR東日本のECサイト 不正アクセス 最大約15万人会員情報漏えい",
+      "summary": "JR東日本のECサイト「JRE MALL」が不正アクセスを受け、最大約15万人のログインIDや個人情報が漏えいしたおそれがあると発表されました。クレジットカード情報は含まれていません。",
+      "why_important": "鉄道会社が運営するECサイトのセキュリティ対策の現状を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95314",
+      "source": "NHK",
+      "published": "2026-12-21T19:46:25+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "運輸・物流"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "ファンケル再び不正アクセス 個人情報67万人余 漏えいおそれ",
+      "summary": "ファンケルは自社の通販サイトが不正アクセスを受け、67万人余りの会員の氏名や住所などの個人情報が漏えいしたおそれがあると発表しました。現在詳細な調査が進められています。",
+      "why_important": "大手通販サイトの個人情報管理とセキュリティのリスクを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95302",
+      "source": "NHK",
+      "published": "2026-12-21T19:20:28+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "小売"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "損害保険ジャパン 外部委託不正アクセス 最大約2700万件漏えい",
+      "summary": "損害保険ジャパンは、顧客アンケート調査の委託先企業が不正アクセスを受け、最大約2700万件の顧客の個人情報が漏えいした可能性があると発表しました。",
+      "why_important": "大規模な個人情報の外部委託におけるリスク管理の問題点を理解するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95203",
+      "source": "NHK",
+      "published": "2026-12-21T17:53:07+09:00",
+      "tags": {
+        "industries": [
+          "金融",
+          "IT"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "北海道内に大雪予想 27日から5日間、平年比4割増 気象台が備え呼びかけ",
+      "summary": "北海道内で27日から5日間にわたり、平年比4万増の大雪が予想されています。気象台はクリスマス翌日の26日以降、日本海側を中心に強い寒気が流れ込むとして備えを呼びかけています。",
+      "why_important": "年末年始の帰省や旅行の移動計画に直結する気象情報を把握するため",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMkM3Q19TcXpHZ29OTWtNX1czX2g4WmI2aENyQ3JHenVoTzNSUmdUZy1CUDFHYnpRaFZBMzRrSm4tVkFORDltdm1sTGtGSEItd0VqaVNhVkc0dw?oc=5",
+      "source": "北海道新聞デジタル",
+      "published": "2026-12-21T17:39:05+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "旅行",
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "厚労省 来年度予算案の新たな投資枠 創薬支援に815億円で調整",
+      "summary": "厚生労働省は来年度予算案の新たな投資枠を活用し、革新的な新薬の研究開発を促すため、企業への支援や環境整備に815億円を盛り込む方向で調整しています。",
+      "why_important": "医療・製薬業界における政府の支援方針や研究開発の方向性を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95123",
+      "source": "NHK",
+      "published": "2026-12-21T16:31:00+09:00",
+      "tags": {
+        "industries": [
+          "医療・製薬"
+        ],
+        "hobbies": [
+          "健康"
+        ]
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 10889,
+    "output": 2421
+  },
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:28:46+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
