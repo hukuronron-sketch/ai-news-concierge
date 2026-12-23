@@ -1,0 +1,356 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
+        "summary": "政府の来年度予算案が固まり、一般会計の総額は過去最大の151兆円余りとなりました。過去最高を見込む税収や基金の見直しで財源を確保し、新たな国債発行額は39兆円台に抑える方針です。",
+        "why_important": "国の財政方針や税収の動向が今後の社会保障や景気に直結するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
+        "source": "NHK",
+        "published": "2026-12-24T05:00:38+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+        "summary": "第222臨時国会が80日間の会期を終えて閉会しました。今国会では食料品の消費税減税関連法や衆議院議員の定数削減法などが成立しました。",
+        "why_important": "生活に関わる消費税の税率や選挙制度のルールが変更されるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+        "source": "NHK",
+        "published": "2026-12-23T23:20:11+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
+        "summary": "政府の来年度予算案の概要が明らかになり、一般会計の総額は過去最大の151兆7000億円程度となりました。税収の大幅増を見込み、新規国債発行額は39兆5000億円程度に抑える計画です。",
+        "why_important": "国の来年度の歳出規模や経済政策の全体像が決定されるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
+        "source": "NHK",
+        "published": "2026-12-23T17:11:00+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "個人が奨学金をつくる時代へ。ガクシー財団、12月23日から寄付で生まれた4つの給付奨学金の募集を開始",
+        "summary": "ガクシー財団は、12月23日から寄付で生まれた4つの給付型奨学金の募集を開始しました。個人が奨学金をつくる新しい仕組みとして注目されています。",
+        "why_important": "大学生活や学費の負担を軽減する新たな奨学金を利用できるため",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tcVRqWFpsNzNFNUVEWW0wUkRRbTJ3ZTdBbzZkaXZTQm9BQWFTZ25wVllVcmNMbjd6VFlJVkgxTFpqbU1pT2tzQmhNcHNnX2hxaGt0RDdCemdXQQ?oc=5",
+        "source": "AERA DIGITAL",
+        "published": "2026-12-24T01:16:10+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "所得に応じた支援金 来年度は最大2万7000円支給へ",
+        "summary": "政府は、食料品の消費税減税に合わせて支給する所得に応じた支援金について、来年度の1人あたりの最大支給額を2万7000円とする方針を固めました。税収の伸びを財源に充てます。",
+        "why_important": "物価高騰対策として学生自身の生活費の補助金が増額されるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261223de96511",
+        "source": "NHK",
+        "published": "2026-12-23T21:44:50+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "奨学金480万円が返済646万円に 日銀利上げで広がる進学格差への懸念、返済中の社会人にも影響",
+        "summary": "日銀の利上げに伴い、奨学金の返済額が増加することで進学格差が広がる懸念が示されています。在学中の学生だけでなく、すでに返済中の社会人にも大きな影響が出ています。",
+        "why_important": "将来の奨学金返済負担が想定よりも重くなる可能性があるため",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50dlRzWm5SSGVJVkw3ajMxaklBNE12RHlvTVhvTG10cXM4NkI1Nk1rZGVFc09UOU1UTXN5TTNGNXg3Ql9zbHdKQndxaTFZTzQ?oc=5",
+        "source": "coki",
+        "published": "2026-12-23T17:10:41+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "給付型奨学金を12%増へ、私大下宿生で年91万→102万円 物価上昇に対応",
+        "summary": "政府は物価上昇に対応するため、給付型奨学金を12%増額する方針を固めました。私立大学の下宿生の場合、支給額が年間91万円から102万円に引き上げられます。",
+        "why_important": "一人暮らしの私立大生の生活費や学費の負担が軽くなるため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeDJ5TFA3MDdxbjVUTE1hVnVoeVBkTkZra251bS1jQW9POHc5VWptUEo1OWZUZW5TMzluWWZsd3JfcXRLWFhVRFZXTjJpMDJPNFNOR3ZBdkZuSS1uNDc1eXN5ZHJRZUFqYzNmdw?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-23T16:33:38+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "「マイナビ 2028年卒インターンシップ・キャリア形成支援活動に関する企業調査＜大学3年生へのキャリア形成支援＞」を発表",
+        "summary": "マイナビは、2028年卒の学生を対象としたインターンシップやキャリア形成支援活動に関する企業調査の結果を発表しました。企業の採用活動の早期化に対応する動きが進んでいます。",
+        "why_important": "今後のインターンや採用スケジュールの早期化の傾向がわかるため",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VQXhETHBOaEtfVWJNelhwVm1qOFdEWEdPMzN3em42VlVsTjdHZi03dFhrZnRUcTZuWVlOOEZ6MUNZbk1Jd0huNmRWaUlPekgtSUVCYVV1bGJQaGg4aVN4SFZCMEhTTUNtdTdYdUZUUjNZUQ?oc=5",
+        "source": "Infoseek",
+        "published": "2026-12-24T05:10:02+09:00",
+        "tags": {
+          "industries": [
+            "マスコミ・広告"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "トヨタ・日産提携交渉 車産業の危機、70年来のライバル近づける",
+        "summary": "トヨタ自動車と日産自動車が、自動車のエンジンやハイブリッドシステムなどの分野で提携に向けた協議を行っていることが分かりました。自動車業界の厳しい経営環境が背景にあります。",
+        "why_important": "自動車業界を志望する学生にとって大手企業の動向や採用に影響するため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5M1hHSVVpdndRS2p2eWVzZGpDbnNESWM0WWdsU0xRTE42bTRBWVU2SzBHSkJUbHVqNlZUNFlRU0NvXzI2SWZOX0tYdFZISzR1NnFRbW9nelpfenh4ZFJfbFJZd0ZRM1FwV0NpTA?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-24T05:00:00+09:00",
+        "tags": {
+          "industries": [
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "就活前倒しで焦る学生「合同説明会の登録者1.5倍」 外資就活ドットコム",
+        "summary": "就職活動の早期化が進む中、合同説明会の登録者が前年比の1.5倍に急増するなど、準備を急ぐ学生の姿が見られます。外資就活ドットコムが現状を報じています。",
+        "why_important": "同級生の動きが早まっており自身の就活スケジュールを直す必要があるため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BVHZ6YTVUc3FQaWg5OGkzRndRell4dFpRVlZzWnNCcVNFN2tJUEg5aTdueDZtbkdZbHI5Z1d3TGxKaUNqNXNxa0UtUGwxS3Z2TVBpREVNelBsSVY5dDlRT1plcXNhREV6ZmFHXw?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-24T05:00:00+09:00",
+        "tags": {
+          "industries": [
+            "IT"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
+        "summary": "トヨタ自動車が日産自動車に対し、ハイブリッド車システムの提携を打診していたことが分かりました。ホンダとの統合協議を終えた日産の今後の対応に注目が集まっています。",
+        "why_important": "志望企業のビジネスモデルや業界勢力図が大きく変わる可能性があるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
+        "source": "NHK",
+        "published": "2026-12-24T01:16:54+09:00",
+        "tags": {
+          "industries": [
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "大学生の就活に異変 採用 新卒より中途重視に?",
+        "summary": "近年の大学生の就職活動において、新卒採用よりも中途採用を重視する動きが強まっているのではないかと懸念されています。企業の採用方針の変化が注目されています。",
+        "why_important": "新卒一括採用の前提や今後の選考倍率に変化が出る可能性があるため",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UcXAxcVlDdWQzS1c1b1BDQzFqMGlqR3l2RXRBMmhPUnRocDFzeFRyUGdWSzk2eDE5QWFHTnNDaXR5d3FTclhBRE1uWnp5TFY0YVI3SGVGZHA3RHJqWThR?oc=5",
+        "source": "テレ東BIZ",
+        "published": "2026-12-23T22:00:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "滋賀銀行、来年２月に金利引き上げ 日銀の追加利上げ受け",
+      "summary": "滋賀銀行は、日本銀行の追加利上げの決定を受け、来年2月に各種金利を引き上げることを発表しました。地域経済や住宅ローン金利への影響が始まっています。",
+      "why_important": "銀行の預金金利や住宅ローンなどの借入金利が変動するため",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwMFpVSlpPanBNY2MzU1lqWWpIMV9Pc1lGczdrOTJSSzRvNFd4UVRma1NlUV9JRDhwVTJFQlpVWXlJVHhIcDF5MVR6UExTMFlOUkcyNWNxa0JiU2M?oc=5",
+      "source": "京都新聞デジタル",
+      "published": "2026-12-24T06:00:00+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "北海道・三陸沖後発地震注意情報 すぐに避難できる備えを",
+      "summary": "北海道東方沖の地震を受けて、千島海溝・日本海溝沿いでは巨大地震が起きる可能性が普段より高まっています。「北海道・三陸沖後発地震注意情報」が出されており、避難の備えが呼びかけられています。",
+      "why_important": "大規模な地震への備えや避難経路を再確認する必要があるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96586",
+      "source": "NHK",
+      "published": "2026-12-24T05:40:28+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
+      "summary": "2026年に最も聴かれた楽曲のランキングが発表され、ネット配信での再生回数において米津玄師さんの「IRIS OUT」が1位に輝きました。",
+      "why_important": "今年の音楽シーンや流行した楽曲のトレンドを把握できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96581",
+      "source": "NHK",
+      "published": "2026-12-24T05:27:28+09:00",
+      "tags": {
+        "industries": [
+          "エンタメ"
+        ],
+        "hobbies": [
+          "音楽"
+        ]
+      }
+    },
+    {
+      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+      "summary": "京成電鉄押上線で発生した脱線事故について、電車は押上駅を出発してすぐのトンネル内で脱線したとみられています。運輸安全委員会が原因を調査しています。",
+      "why_important": "利用する路線の安全性や今後のダイヤの運行状況に影響するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+      "source": "NHK",
+      "published": "2026-12-24T05:17:00+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る",
+      "summary": "2027年3月以降にアメリカの民間宇宙船で初飛行を予定している宇宙飛行士の諏訪理さんが、都内のイベントでフライトに向けた意気込みを語りました。",
+      "why_important": "日本人宇宙飛行士の新しい宇宙挑戦のスケジュールがわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96580",
+      "source": "NHK",
+      "published": "2026-12-24T04:35:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "みずほFG 企業に買収資金を融資する専門のファンドを設立へ",
+      "summary": "みずほフィナンシャルグループは、企業の買収や合併を支援するため、買収資金を融資する専門のファンドを来年にも新設する方針を固めました。",
+      "why_important": "金融業界における企業買収向けの新しい融資サービスが始まるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96509",
+      "source": "NHK",
+      "published": "2026-12-23T22:18:49+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "ケンタッキー 最大1700万人余の情報漏えいの可能性",
+      "summary": "日本ケンタッキー・フライド・チキンは、利用する外部ITサービスへの不正アクセスにより、最大1700万人余りのアプリ会員情報が漏えいした可能性があると発表しました。",
+      "why_important": "自分が使っているアプリから個人情報が流出している恐れがあるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96521",
+      "source": "NHK",
+      "published": "2026-12-23T21:47:20+09:00",
+      "tags": {
+        "industries": [
+          "小売",
+          "食品"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "政府 ＥＶ補助 年末登録の車も対象へ",
+      "summary": "政府は電気自動車などを購入する際の補助金について、対象期間を前倒しし、年末に登録された車も含める方針を固めました。",
+      "why_important": "電気自動車の購入費用に関する補助金の適用範囲が広がるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96515",
+      "source": "NHK",
+      "published": "2026-12-23T21:22:32+09:00",
+      "tags": {
+        "industries": [
+          "メーカー"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
+      "summary": "中国商務省は、日系企業2社が無許可で半導体材料である希少金属のガリウムを大量に輸出していたとして、総額約125億円の罰金を科すと発表しました。",
+      "why_important": "中国でビジネスを行う日本企業への規制やリスクが高まるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96409",
+      "source": "NHK",
+      "published": "2026-12-23T18:29:11+09:00",
+      "tags": {
+        "industries": [
+          "メーカー"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "岩手県の系列異なる民放2社 来年4月の経営統合を発表",
+      "summary": "岩手県の民放テレビ局であるテレビ岩手と岩手めんこいテレビは、来年4月に持ち株会社を設立して経営統合すると発表しました。",
+      "why_important": "地方メディアの再編や経営統合の新しい動きを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96383",
+      "source": "NHK",
+      "published": "2026-12-23T18:14:00+09:00",
+      "tags": {
+        "industries": [
+          "マスコミ・広告"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
+      "summary": "経済産業省の事故調査委員会は、今年7月に発生したイオンモール熊本での大規模な爆発事故について、2階南側のロッカースペース付近で起きたとする中間調査結果を公表しました。",
+      "why_important": "商業施設での安全管理や事故原因の調査状況が明らかになるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96294",
+      "source": "NHK",
+      "published": "2026-12-23T17:29:00+09:00",
+      "tags": {
+        "industries": [
+          "小売",
+          "不動産・建設"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "楽天証券情報漏えい問題 顧客5人が賠償求め東京地裁に集団提訴",
+      "summary": "楽天証券のシステムへの不正アクセスによる資産情報漏えい問題をめぐり、被害を受けた顧客5人が1人あたり5万5000円の損害賠償を求めて集団提訴しました。",
+      "why_important": "ネット証券のセキュリティ事故における損害賠償請求の動向がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96295",
+      "source": "NHK",
+      "published": "2026-12-23T17:07:00+09:00",
+      "tags": {
+        "industries": [
+          "金融",
+          "IT"
+        ],
+        "hobbies": []
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11189,
+    "output": 2785
+  },
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:27:44+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
