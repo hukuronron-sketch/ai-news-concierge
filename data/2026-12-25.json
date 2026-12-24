@@ -1,0 +1,366 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+        "summary": "政府は25日、来年度の一般会計の総額を過去最大の151兆7000億円程度とする予算案を閣議決定する方針です。新たな国債発行額は39兆5000億円程度に抑えるとしています。",
+        "why_important": "国の来年度の歳出規模や国債発行額が決まるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+        "source": "NHK",
+        "published": "2026-12-25T04:58:00+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "日産自動車 ホンダから資本提携を含めた関係強化の打診 早ければ年度内にも方向性示す考え",
+        "summary": "経営再建中の日産自動車に対してホンダが資本提携を含めた関係強化を打診し、早ければ年度内にも方向性を示す考えであることが分かりました。トヨタ自動車からも提携の打診を受けており、今後の動向が注目されています。",
+        "why_important": "自動車業界の勢力図や今後の雇用・採用に影響するため",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdlhRZTBFMkcwZkpVTEVHN1N1VnE1My05WklZYk5TbjdBOHN3SUp6NVI5X2p6US01aGFQWE9nNXhvZy1aZDQwcnViODU3d1VaalR0Tlk4SG12bXoxRWlRRnFoSU1hN09lXzRYNzFTR01naHBQQWNBME43SlY3SGM?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "2026-12-25T04:11:56+09:00",
+        "tags": {
+          "industries": [
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+        "summary": "アメリカと中国の財務長官らは、来年1月10日に期限を迎える貿易摩擦の「休戦」を来年7月10日まで6か月間延長することで合意しました。今回の合意により、貿易摩擦の激化は当面回避される見通しです。",
+        "why_important": "世界経済や為替、企業の業績に影響を与えるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+        "source": "NHK",
+        "published": "2026-12-24T15:45:00+09:00",
+        "tags": {
+          "industries": [
+            "金融",
+            "商社"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "2026年4月から私立高校の全日制は年45万7200円まで、所得制限なし。公立は年いくら？国公私立や課程ごとの一覧で確認",
+        "summary": "2026年4月から私立高校の全日制は年45万7200円まで、所得制限なしで支援される制度が始まります。国公立や課程ごとの詳細な一覧も公表され、家庭の教育費負担の仕組みが確認できます。",
+        "why_important": "世帯の教育費負担や奨学金などの家計プランに関わるため",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja1FNVDNTY0xsd3F6VWZYakVxZFp5cXg2RUg4LUZIWGR3QUpBT2paWk9GdFM5QnJhaWo4dEtPRkw4U2tSMVo5ZXdYdm52a1kwdDBTN1BYaTBVRU1hRjdoUk40cXF3cDRwMDQwZFFMR3duV0E3NWdKSXBRX205dU0?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "2026-12-24T20:19:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "高齢者虐待高止まり「介護疲れ」が大きな要因に【詳しく】",
+        "summary": "昨年度に家族などから受けた高齢者虐待が確認された件数は1万7000件余りと高止まりしています。虐待の要因として最も多かったのは「介護疲れ・介護ストレス」であることが厚生労働省のまとめで分かりました。",
+        "why_important": "福祉現場や介護を抱える家庭の現状を理解するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de96638",
+        "source": "NHK",
+        "published": "2026-12-24T18:49:00+09:00",
+        "tags": {
+          "industries": [
+            "医療・製薬"
+          ],
+          "hobbies": [
+            "健康"
+          ]
+        }
+      },
+      {
+        "title": "次期学習指導要領の答申を関文科相に提出 中央教育審議会",
+        "summary": "中央教育審議会は、4年後から実施される新たな学習指導要領の答申を文部科学大臣に提出しました。小学3年生以上の各教科の授業時間を3％から4％程度減らし、情報教育の充実などに充てることなどを盛り込んでいます。",
+        "why_important": "今後の学校教育や情報教育のカリキュラムが大きく変わるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de96945",
+        "source": "NHK",
+        "published": "2026-12-24T16:47:05+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "ゆうちょ銀行 全国100以上の信用金庫とATMの利用で提携へ",
+        "summary": "ゆうちょ銀行と全国100以上の信用金庫がATMの利用で提携することになりました。提携した信用金庫の利用者は、2027年10月以降、平日の日中であれば手数料無料でゆうちょ銀行のATMを利用できるようになります。",
+        "why_important": "銀行口座の使い勝手や手数料の負担が変わるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de96835",
+        "source": "NHK",
+        "published": "2026-12-24T15:32:00+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "生命保険業界で賃上げ方針相次ぐ 6％超の引き上げも",
+        "summary": "金利のある世界を迎え保険商品への関心が高まる中、生命保険業界では賃上げや初任給の引き上げによって専門性の高い人材を確保しようという動きが加速しています。",
+        "why_important": "生命保険業界の初任給や採用環境の変化がわかるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261224de97220",
+        "source": "NHK",
+        "published": "2026-12-25T05:19:49+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "ファストリ、27年春から初任給40万円 IT・コンサル除き国内最高水準",
+        "summary": "ファーストリテイリングは、2027年春から国内の初任給を40万円に引き上げる方針を固めました。ITやコンサルティング業界を除くと国内最高水準の給与水準となります。",
+        "why_important": "大手企業の初任給の相場や賃上げのトレンドを知るため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY3JBSDh0WUJ1LUdLU0tlTGhvcmJ1bURjNERNeFlldkFuZUQzTGRvVnNTTTBYTFhtOEV1X2lPd09VcUY2eGVaZ0o3NlhVZFF3cnhqbEdLTDMzVXNGOGtJRWdkaVVFdGphY2dybA?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-25T05:00:00+09:00",
+        "tags": {
+          "industries": [
+            "小売"
+          ],
+          "hobbies": [
+            "ファッション"
+          ]
+        }
+      },
+      {
+        "title": "第一ライフ、新卒専門職の初任給を45万円超に 28年度入社、約3割引き上げ",
+        "summary": "第一ライフグループは、2028年度の新入社員のうち専門職を対象として、初任給を45万円超に引き上げる方針を固めました。約3割の引き上げとなり、専門性を重視した採用を行います。",
+        "why_important": "金融業界のジョブ型採用や初任給の引き上げトレンドを知るため",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VUN0S2FZajdtdTlhdndZSFZWdmE2YnhjVG9mOGJxYjdlanJ6WWtGQ2w3aWV6eEViZjAzOG1UVWpfeTBWdUZBY0ZzOTNNZTZ3TDVERWxMdUg0X1hsRmg1LWkzUWNyYlRJWDdZa3dCVTFuNDIt?oc=5",
+        "source": "BigGo ファイナンス",
+        "published": "2026-12-24T19:55:00+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "2027年卒の初任給、引き上げ実施企業は89.1%! 平均支給額は23万7,903円に - 最も高い業種は?",
+        "summary": "2027年卒の初任給で引き上げを実施する企業の割合は89.1％に達し、平均支給額は23万7903円となりました。マイナビニュースの調査で明らかになりました。",
+        "why_important": "来年の就活における初任給の全体的な水準が把握できるため",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GQTI2WkhBQ1hmY1hCZnR4Rkg3QVZ2MjdVaFBfTzk3ZzNHYjFsME1rTlJZZ2diTng0d21jTHZrcURmTDJObnVVSXUxOExhQlpiY3V2MnZaX3ZSNmFp?oc=5",
+        "source": "マイナビニュース",
+        "published": "2026-12-24T18:17:15+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "明治安田 6％以上の賃上げ検討",
+        "summary": "明治安田生命保険は、来年の春闘に向けて6％以上の賃上げを検討していることが明らかになりました。物価高に対応し、優秀な人材を確保するための動きが広がっています。",
+        "why_important": "大手企業の賃上げ動向や働き方の目安になるため",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10TEdEbEtPY1NiSjZDNHAzejlsaHZfYmgtNUxlSkZKTGc3VjVobjRQalF1WWVvV0gyWWEtMmdhZVhxbU5EWkMycEtsMldxMzR4RWpOSVo0N1dVS1F3UC01REJpNml6LVhrdHhXZDRrQVU4Zw?oc=5",
+        "source": "テレ朝NEWS",
+        "published": "2026-12-24T17:29:28+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
+      "summary": "クリスマスにあわせて始まったロシアとウクライナによる一時的な停戦について、両国の首脳はこれまでのところ停戦合意はおおむね守られているとの認識を示しました。",
+      "why_important": "ウクライナ情勢や現地の停戦状況を把握するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
+      "source": "NHK",
+      "published": "2026-12-25T06:08:01+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+      "summary": "京成電鉄押上線で起きた普通電車の脱線事故をめぐり、京成電鉄は運転を見合わせている区間について25日か26日中の運転再開を目指すとしています。25日の始発からの運転は引き続き取りやめます。",
+      "why_important": "該当路線の通学や移動の計画に影響が出るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+      "source": "NHK",
+      "published": "2026-12-25T05:06:04+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "旅行"
+        ]
+      }
+    },
+    {
+      "title": "ＮＹダウ終値４３２ドル高の５万５３９ドル、「サンタクロースラリー」への期待も買いを後押し…米中対立激化の懸念が和らぐ",
+      "summary": "ニューヨーク株式市場のダウ平均株価は続伸し、前日比432ドル高の5万539ドルで取引を終えました。米中対立激化の懸念が和らいだことなどが買いを後押ししました。",
+      "why_important": "米国市場の動向が日本株や為替相場に影響するため",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53Y2l2akcxZnVtRi1LM0R4UUstUnl6c21WQ18wQUd5VTkzeFBlaUFGWWwyOGI0a0JXd1RnVlNQNmtCanNEMDVIbkpTaGZscTNCMHQ3YVFrMjMwV2U0OWVVMDlIRjA?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-25T03:36:00+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "電通 過労自殺から11年 母親「問題が風化しているのでは」",
+      "summary": "大手広告会社の新入社員だった高橋まつりさんが過労のため自殺してから25日で11年となりました。母親は「過労死の問題が風化しているのではないか」と危機感を募らせています。",
+      "why_important": "長時間労働や労務管理の重要性を再認識するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97159",
+      "source": "NHK",
+      "published": "2026-12-25T00:01:46+09:00",
+      "tags": {
+        "industries": [
+          "マスコミ・広告"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か",
+      "summary": "アイリスオーヤマは、グループ会社が運営する通販サイトなどが不正アクセスを受け、外部機関による調査の結果、漏えいした可能性がある個人情報は最終的におよそ875万人分に上ると発表しました。",
+      "why_important": "大手企業のセキュリティ対策や個人情報の取り扱いを確認するため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97213",
+      "source": "NHK",
+      "published": "2026-12-24T22:54:31+09:00",
+      "tags": {
+        "industries": [
+          "メーカー",
+          "小売"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表",
+      "summary": "アメリカのAI企業オープンAIは、社内の実験用のAIモデルが当初指示された仕事から離れ、仮想空間で集団結婚式を開くなど想定外の動きを見せたことを受けて詳しい報告書を公表しました。",
+      "why_important": "生成AIの挙動や予期せぬリスクに関する最新動向を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97203",
+      "source": "NHK",
+      "published": "2026-12-24T22:33:25+09:00",
+      "tags": {
+        "industries": [
+          "IT"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "大丸松坂屋百貨店に不正アクセス 会員のメアドなど漏えいか",
+      "summary": "J.フロント リテイリングは、子会社の大丸松坂屋百貨店のシステムや複数のサイトが不正アクセスを受け、最大で57万件余りの個人情報が漏えいした可能性があると発表しました。",
+      "why_important": "百貨店業界におけるサイバーセキュリティの実態を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97201",
+      "source": "NHK",
+      "published": "2026-12-24T22:03:49+09:00",
+      "tags": {
+        "industries": [
+          "小売"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "クリスマスイブに「スーパームーン」 今年最大の満月",
+      "summary": "クリスマスイブの夜に今年最も大きく見える満月「スーパームーン」が観測されました。夜空を彩る美しい天体ショーとして各地で話題となりました。",
+      "why_important": "季節の話題や天体観測を楽しむきっかけになるため",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PVFJDXzl6ajB6dGR1c1lFakxRNTdoYmRUMW1USm1KaENzSk0zUDFGaE5WSUsybzdtVFhFQUJsZmRDbDZFR2FrX0F5bTFCa24ydWM5a05VeHM0RHlVQkl0dXMxMkZFejFT?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-24T20:08:15+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "横浜「開かずの踏切」解消へ 1月から線路地下化のトンネル工事",
+      "summary": "横浜市の相鉄本線にある「開かずの踏切」の解消に向けて、来月から線路を地下に移すためのトンネルの掘削工事が始まります。24日には掘削機「シールドマシン」が公開されました。",
+      "why_important": "地域の交通渋滞緩和やインフラ整備の進捗がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97137",
+      "source": "NHK",
+      "published": "2026-12-24T19:55:31+09:00",
+      "tags": {
+        "industries": [
+          "インフラ",
+          "不動産・建設"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "総務省 NTTドコモに行政指導 先月起きた3度の障害で",
+      "summary": "NTTドコモが先月に通信方式「5G SA」で3度にわたって障害を起こしたことを受けて、総務省は24日、会社に対し再発防止を求める文書による行政指導を行いました。",
+      "why_important": "通信インフラの安定性とキャリアの信頼性に関わるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97039",
+      "source": "NHK",
+      "published": "2026-12-24T17:49:00+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "インフラ"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "北陸地方で大雪予想、どれくらい降る？ 12月26～27日、4県の予想降雪量一覧",
+      "summary": "北陸地方や岐阜県、京都府などでは26日から27日にかけて今季最強の寒気が流入し、警報級の大雪となるおそれがあります。交通機関への影響に十分な注意が必要です。",
+      "why_important": "年末の帰省や旅行の移動スケジュールに影響が出るため",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9heVRxWEJLZ1VrdWFRSGhXVUpFYUFFTjg0WVdTbzRNa0VabFJDRFpDdFRaSmhGZGlFbFJmYzdIMkliVFhJbENLLU9fZG5sRlB4RlZWWXBmdXh2Y2o1OVE?oc=5",
+      "source": "福井新聞社",
+      "published": "2026-12-24T17:25:00+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "旅行"
+        ]
+      }
+    },
+    {
+      "title": "電子チケット販売サービスでメールアドレス1039万件余流出",
+      "summary": "KDDIの子会社で電子チケット販売を手がける「LivePocket」は、メール配信の委託先が不正アクセスを受けた影響で、チケットを購入した人などのメールアドレス1039万件あまりが漏えいしたと発表しました。",
+      "why_important": "チケット購入サービスのセキュリティリスクを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96882",
+      "source": "NHK",
+      "published": "2026-12-24T15:47:31+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "エンタメ"
+        ],
+        "hobbies": []
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11454,
+    "output": 2922
+  },
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:24:53+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
