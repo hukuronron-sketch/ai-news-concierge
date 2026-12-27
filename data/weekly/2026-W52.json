@@ -1,0 +1,185 @@
+{
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "days_used": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "generated_at": "2026-12-27T21:40:27+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11935,
+    "output": 995
+  },
+  "top_topics": [
+    {
+      "title": "日銀が政策金利を1.5％に引き上げ",
+      "summary": "日銀は円安による物価上昇への懸念から政策金利を1.5％に引き上げました。利上げは今年3回行われ、バブル期以来の水準となっています。",
+      "why_important": "住宅ローンや日々の買い物などの金利や物価に直接影響するため",
+      "articles": [
+        {
+          "title": "日銀、1.5％に利上げ 円安の物価上昇懸念強める",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxc01LUjhrM1dLa0oxVGdjei1fNElTdk5SRUFINl9mTmxIeHZBYWFhWEVzQ2gya2lKQ2FEQ2RPX1JJQWZsbWc2Z2hxYjdUekp4VEdJclZDOVk?oc=5",
+          "source": "日刊工業新聞",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "［経済回顧2026］（5）利上げ年3回 37年ぶり 日銀政策金利1．5％に 物価抑制 急ピッチ対応",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GLWYyZlpwWVgzeERPcndaQ2Q0QUpBay1xbGE5R2pSQXlUUC1zM1RVaHRGbklmN3R0bmNNMFNnWklNdWNHRkd0dTdvR2llRVllb1BDOFhhZnBVd1pvZ0E?oc=5",
+          "source": "沖縄タイムス社",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
+          "source": "野村證券",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "title": "過去最大の151兆円超す来年度予算案",
+      "summary": "政府は来年度の一般会計総額を過去最大の151兆円余りとする予算案を決定しました。過去最高を見込む税収で財源を確保し、新たな国債発行額は抑制されています。",
+      "why_important": "国の財政方針や税収の動向が今後の社会保障や景気に直結するため",
+      "articles": [
+        {
+          "title": "来年度予算案 過去最大の総額150兆円超で調整",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
+          "source": "NHK",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
+          "source": "NHK",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+          "source": "NHK",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "自動車業界で進むホンダと日産の提携協議",
+      "summary": "経営再建中の日産自動車に対し、ホンダが資本提携を含めた関係強化やEV用電池での連携を打診しています。トヨタ自動車からも提携の打診を受けており動向が注目されています。",
+      "why_important": "自動車業界の勢力図や今後の雇用・採用に影響するため",
+      "articles": [
+        {
+          "title": "日産自動車 ホンダから資本提携を含めた関係強化の打診 早ければ年度内にも方向性示す考え",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdlhRZTBFMkcwZkpVTEVHN1N1VnE1My05WklZYk5TbjdBOHN3SUp6NVI5X2p6US01aGFQWE9nNXhvZy1aZDQwcnViODU3d1VaalR0Tlk4SG12bXoxRWlRRnFoSU1hN09lXzRYNzFTR01naHBQQWNBME43SlY3SGM?oc=5",
+          "source": "Yahoo!ニュース",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+          "source": "NHK",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+          "source": "NHK",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "title": "臨時国会が閉会し消費税減税法などが成立",
+      "summary": "80日間の会期を終えて臨時国会が閉会し、食料品の消費税減税関連法や衆議院議員の定数削減法などが成立しました。閣僚の追及や論戦も行われました。",
+      "why_important": "生活に関わる消費税の税率や選挙制度のルールが変更されるため",
+      "articles": [
+        {
+          "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+          "source": "NHK",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+          "source": "NHK",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "米中貿易摩擦の「休戦」が6か月間延長",
+      "summary": "アメリカと中国の財務長官らは、来年1月に期限を迎える貿易摩擦の休戦を来年7月まで6か月間延長することで合意しました。激化は当面回避される見通しです。",
+      "why_important": "世界経済や為替、企業の業績に影響を与えるため",
+      "articles": [
+        {
+          "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+          "source": "NHK",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "students": {
+    "overview": "日銀の利上げによる奨学金返済への不安が広がる一方、物価高に対応した給付型奨学金の増額や支援金の支給方針が示されました。また、私立高校の無償化に伴う隠れ教育費の実態や、東京23区の大学定員規制の議論など進路に関わる動きも続いています。",
+    "points": [
+      "日銀の利上げにより貸与型奨学金の返済負担増への懸念が広がるため",
+      "物価高騰に対応し私立大下宿生の給付型奨学金などが増額されるため",
+      "私立高校の授業料が無償化されても諸費用の隠れ教育費が負担になるため"
+    ],
+    "articles": [
+      {
+        "title": "奨学金240万円、返済は300万円「こんなに多いのか」 日銀利上げの余波、不安募る学生たち",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XVUsydURnc2cxMlYySlltR2h6VzNVSFFtTjdudEg2RnlxNTRwTmJVNFhseWttTGJtdlcxRVFzT0ZKd2pONTdfQnhLOElOSDA0RVM3Nw?oc=5",
+        "source": "中日新聞Web",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "給付型奨学金を12%増へ、私大下宿生で年91万→102万円 物価上昇に対応",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeDJ5TFA3MDdxbjVUTE1hVnVoeVBkTkZra251bS1jQW9POHc5VWptUEo1OWZUZW5TMzluWWZsd3JfcXRLWFhVRFZXTjJpMDJPNFNOR3ZBdkZuSS1uNDc1eXN5ZHJRZUFqYzNmdw?oc=5",
+        "source": "日本経済新聞",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "授業料は無償化でも体操服や修学旅行など＜想定外＞の「隠れ教育費」…私立高校の学費滞納率、大阪が全国ワースト２",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YlFLRlI4TTlLd0ROVjRLdjJSZEVneWZHbFFfM3RrUjlnOGFvVENQSGFXRzgzdVc0cGZtUF9nalFOcl9YQzk3Qm9vTkxaMlRpWUlOTFZ3bHhSdEtaRWlTay02eEVnYVpETnhRYmNiT19zQQ?oc=5",
+        "source": "読売新聞",
+        "date": "2026-12-26"
+      }
+    ]
+  },
+  "job_hunting": {
+    "overview": "2027年春闘に向けた賃上げ要求や初任給の大幅な引き上げ方針が相次ぎ発表されています。また、採用スケジュールの前倒しやAI面接、新しい形式の就活イベントなど選考スタイルの変化への対応が求められています。",
+    "points": [
+      "大手企業や生命保険業界などで高水準の賃上げや初任給引き上げが相次ぐため",
+      "29年卒以降を見据えて就職活動の早期化やスケジュール前倒しの動きが進むため",
+      "アバターを使うAI面接やファンミーティングなど選考の多様化が進むため"
+    ],
+    "articles": [
+      {
+        "title": "アバター相手は意外と話しやすい？新卒採用を中心に広がる「AI面接」を体験してきた",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yV0V5c3BVbmRCd2x3ME1MV2tMY3JUSjNtU2xHVll5N25iSy1PaXA4R3VvSGR0X0dMcUNsMVRnY1lVeFVTTzM5Zm5QTkcwUm1pTUlDMUVR0gFbQVVfeXFMTV8zbGRmMXBpNVZVMjFSUE9tUy0wZGQwYnJaSElxMzl2ZjNHcHhJYWxmMjBWTXFVeElRRTRqalpVREV5RDMyTlZ5ck5EZTRxeUJjUFJ4U2FldU56cw?oc=5",
+        "source": "ウォーカープラス",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "就活でもファンミーティング カルビーはSNS投稿可、親も参加で企業理解を促進",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pQmltVml0SEROWEI0Z0RXNGhkTHBGdzByNTdIUi1ncTFKZ05JRGNEaEc0TlQ2a1VqdzBMNUh5SXlkWU0yNE9XS3NHUFZLaWhKMUtfcFpHdGVzU1NneVZJSm5iQzBFa2t1Q0dMRA?oc=5",
+        "source": "日本経済新聞",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "ファストリ、27年春から初任給40万円 IT・コンサル除き国内最高水準",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY3JBSDh0WUJ1LUdLU0tlTGhvcmJ1bURjNERNeFlldkFuZUQzTGRvVnNTTTBYTFhtOEV1X2lPd09VcUY2eGVaZ0o3NlhVZFF3cnhqbEdLTDMzVXNGOGtJRWdkaVVFdGphY2dybA?oc=5",
+        "source": "日本経済新聞",
+        "date": "2026-12-25"
+      }
+    ]
+  }
+}
