@@ -1,0 +1,329 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」",
+        "summary": "アメリカのトランプ大統領は28日、カリブ海の社会主義国キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は攻撃を国際法違反と非難し、米国外交関係の断絶を表明するなど事態が緊迫しています。",
+        "why_important": "海外の紛争や地政学リスクによって為替や輸入物価が大きく変動するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+        "source": "NHK",
+        "published": "2026-12-29T04:26:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "関文部科学相が辞任 政治資金パーティーめぐる指摘相次ぐ",
+        "summary": "政治資金パーティーをめぐる指摘が相次いでいた関文部科学大臣が28日、辞表を提出しました。高市改造内閣での閣僚の辞任は2人目で、来月に控える通常国会での予算案審議への影響が懸念されています。",
+        "why_important": "国の教育政策や予算案の審議スケジュールに直接影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261228de99109",
+        "source": "NHK",
+        "published": "2026-12-28T22:18:00+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も",
+        "summary": "米軍によるキューバの軍事施設攻撃を受け、外国為替市場では有事のドル買いが進んでいます。東京外国為替市場では円相場が1ドル＝162円台半ばで推移し、金融市場への影響が注視されています。",
+        "why_important": "円安が進むことで海外旅行の費用や輸入品の値段がさらに上がるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+        "source": "NHK",
+        "published": "2026-12-29T10:03:14+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+        "summary": "来年1月から3月までに値上げが予定されている食品は4445品目となり、去年の同じ時期に比べて約3倍に増えました。調査会社は消費税の減税を前にした値上げの前倒しではないかと指摘しています。",
+        "why_important": "毎日の食費や生活費の負担が大きく増える可能性があるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+        "source": "NHK",
+        "published": "2026-12-29T11:24:00+09:00",
+        "tags": {
+          "industries": [
+            "食品",
+            "小売"
+          ],
+          "hobbies": [
+            "料理"
+          ]
+        }
+      },
+      {
+        "title": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ",
+        "summary": "全日空や日本航空などは、航空機の機内に持ち込めるモバイルバッテリーの容量制限を1月から引き下げます。ノートパソコンを充電できる大型のものなどは上限を超える場合があるため事前の確認が必要です。",
+        "why_important": "飛行機で帰省や旅行をする際に持ち込めない荷物が出るため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261229de99134",
+        "source": "NHK",
+        "published": "2026-12-29T05:33:00+09:00",
+        "tags": {
+          "industries": [
+            "運輸・物流"
+          ],
+          "hobbies": [
+            "旅行"
+          ]
+        }
+      },
+      {
+        "title": "古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”",
+        "summary": "OSが古いバージョンのままのスマートフォンを狙い、閲覧するだけでパスワードなどが盗まれるおそれのある日本語のサイトが確認されました。セキュリティー会社は最新のバージョンへ更新するよう呼びかけています。",
+        "why_important": "個人のスマートフォンから重要な情報が盗まれる被害を防ぐため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261228de99128",
+        "source": "NHK",
+        "published": "2026-12-29T05:29:00+09:00",
+        "tags": {
+          "industries": [
+            "IT"
+          ],
+          "hobbies": [
+            "テクノロジー"
+          ]
+        }
+      },
+      {
+        "title": "小樽市の高校で奨学金支給決定の情報を誤って当事者以外の保護者にも送信 学校側が謝罪",
+        "summary": "小樽市の高校で、奨学金支給決定に関する情報を誤って当事者ではない別の保護者にも送信してしまうミスがありました。学校側は該当する家庭に謝罪し、対応を進めています。",
+        "why_important": "奨学金などの大切な個人情報が外部に漏れるリスクがあるため",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSWJrWnFIR09mUTNyeEtWSy02cjQ0TzE4RFZETjk2WEpudzZyRTNMdlhDel9HUHBOdlpRNkc4UzdwaGZZZk5rN2xTMEFyN3c1UlNYeG9kVEszZw?oc=5",
+        "source": "HTB 北海道テレビ",
+        "published": "2026-12-28T17:38:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "賃金水準「世界に見劣り」 ２７年春闘、賃上げ６％中心―連合会長",
+        "summary": "連合の会長は、日本の賃金水準が世界に見劣りしているとして、2027年の春闘では6％を中心とした賃上げを掲げる方針を示しました。物価高に対応するため積極的な賃上げを求めていく姿勢です。",
+        "why_important": "来年以降の新卒採用での初任給や給与水準の目安になるため",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51MkUwcTlNYy1wMDZpRU94Rm9pcjJoOHE2d09pbW1LR3lENDE0VDAzTDVJazNzUXBfYS1uNndDZi1ERVpPYkhXNTNSWEl4TkhtRjRfS3RNTlpZNm5PS2lQODQ0NA?oc=5",
+        "source": "時事ドットコム",
+        "published": "2026-12-29T07:09:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "2026年【夏】大学生が選んだ『就職人気企業ランキング』 （2028年卒就活前半戦調査）結果発表",
+        "summary": "2026年夏に大学生が選んだ「就職人気企業ランキング」の結果が発表されました。2028年卒の学生を対象とした前半戦の調査となっており、人気の業界や企業が明らかになっています。",
+        "why_important": "今後の企業選びや志望業界を検討する際の参考になるため",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmh4eEh4Mi1fT1RwZ1ladk4tM2xJaUU2WG5iX1NfeG5JQ1kzX1JDNmxOZlc4NXd0SjJ1VDVzTXRWS2o0YnEzTXNTOGJkT2RhZU8tSV9tRWhsZjQtN3FfYzBpZFBybjNHMHF6VkNvYUNqNVltdUZ6RkY4NzVTZFcwaGVfb3BqS0dL?oc=5",
+        "source": "北海道新聞デジタル",
+        "published": "2026-12-29T06:54:20+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "28新卒＞新卒採用イベント『WinC Audition』、新会場「WinC HALL」での開催および追加日程が決定",
+        "summary": "28年卒の新卒採用イベントである『WinC Audition』について、新しい会場である「WinC HALL」での開催および追加日程の実施が決定しました。就活生に向けた新たな機会が提供されます。",
+        "why_important": "早めの時期から参加できる企業の選考やイベントが増えるため",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4eTE2YjRCOHpfVHdOeWR5S3FicHhKQWN6SXdtdWRaaWVjTF9rQ0kyamRyeXIzYVFoeTcyTXVzdk9pYkhyTkNHcmRYcU1IbnZtU0dIUGJ0Qkt5bTNuaGhCVkw3eTJLODduWnNheGd5XzI0XzhI?oc=5",
+        "source": "Excite エキサイト",
+        "published": "2026-12-29T00:40:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "日銀利上げ、「2%到達は9月」予想が中心 QUICK12月調査",
+        "summary": "日本経済新聞社がまとめた12月のQUICK調査によると、日銀による追加利上げの時期について、政策金利が2%に到達するのは「9月」とする予想が中心であることがわかりました。今後の金融政策の動向が注目されています。",
+        "why_important": "企業の資金調達や景気を通じて採用活動や経済動向が変わるため",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IcXFGN2F0YmstczJxT2lWOC1uWVlBUkRVaGthaVljWGZTOUJ2c3ZPU0REeF9zbldpMng1d1lpOXllVGdJN1dpVExIb1p2YkhuNXMzZ3V3NGZ3QXNpQ1RSNFZYazU5RnpXM2NFVw?oc=5",
+        "source": "日本経済新聞",
+        "published": "2026-12-28T16:02:52+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る",
+      "summary": "年末年始をふるさとや行楽地で過ごす人たちで、JR東京駅の新幹線のホームは29日の午前中から多くの家族連れなどで大変混雑しています。",
+      "why_important": "帰省や旅行時の移動で混雑やダイヤの乱れに巻き込まれるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99202",
+      "source": "NHK",
+      "published": "2026-12-29T11:53:46+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "旅行"
+        ]
+      }
+    },
+    {
+      "title": "東証10時 日経平均は堅調 韓国株高も支え",
+      "summary": "29日の東京株式市場では、アメリカの半導体株の値上がりを受けて買い戻しが入り、日経平均株価は前週末より600円以上高い堅調な値動きとなりました。",
+      "why_important": "半導体関連企業の株価や景気全体のトレンドを把握できるため",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODdqWHd3QnVqd2N1RF90X2tVRFlrS1o3bzRCaVBibGs0UnhaanBQTzN2cHNQUG1ORzZKWXZXY2IxYzdBLTNfRGc1YzJINDRfRzZfLVlKZlVYWHNnVjNxYWxaMWxCc0dTNWZxTw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-29T10:11:38+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "金融"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "佳子さま 32歳の誕生日",
+      "summary": "秋篠宮ご夫妻の次女である佳子さまは、29日に32歳の誕生日を迎えられました。これまでの公務や活動の様子が改めて伝えられています。",
+      "why_important": "皇室の方々の近況や公式行事のニュースを把握できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99144",
+      "source": "NHK",
+      "published": "2026-12-29T05:15:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "カレーライス物価、10月は1食335円 前年同月から23円低下",
+      "summary": "民間調査によると、1月のカレーライス物価は1食あたり335円となり、前年同月から23円低下したことがわかりました。食材ごとの価格変動が家計に影響を与えています。",
+      "why_important": "身近な食品や食材の価格変動のトレンドがわかるため",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlcHZjUEt6d0lNdlpuZ2ppSVVHTUkyUEEzX0JOT29ZVld2V1p0WVlRTkt3SU1VdENsdk5CbVRoUHdiOXdvZHR3?oc=5",
+      "source": "Dellows News",
+      "published": "2026-12-29T00:53:24+09:00",
+      "tags": {
+        "industries": [
+          "食品",
+          "小売"
+        ],
+        "hobbies": [
+          "料理"
+        ]
+      }
+    },
+    {
+      "title": "能登半島地震 まもなく3年 能登の現在地は",
+      "summary": "能登半島地震の発生からまもなく3年を迎えます。大規模火災が起きた朝市通りでは来年、地震後初となる店舗の再建と営業再開が予定されており、復興に向けた歩みが続いています。",
+      "why_important": "被災地の現在の復興状況や地域経済の動きを知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99110",
+      "source": "NHK",
+      "published": "2026-12-28T22:40:07+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "日韓首脳会談は来月8日に福井県あわら温泉で開催へ",
+      "summary": "高市総理大臣と韓国の李在明大統領による日韓首脳会談が、年明けの1月8日に福井県のあわら温泉で開催される見通しとなりました。両国の連携や課題について話し合われます。",
+      "why_important": "日本と韓国の外交関係や国際情勢の大きな変化がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99077",
+      "source": "NHK",
+      "published": "2026-12-28T19:47:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "温泉"
+        ]
+      }
+    },
+    {
+      "title": "中国「AI法」が審議入り 世界のルール作り主導もねらいか",
+      "summary": "中国では、AIの開発促進と安全管理を総合的に進めるための「AI法」案が立法機関に初めて提出され、審議入りしました。世界的なルールの主導権争いが活発になっています。",
+      "why_important": "世界的なAI技術の規制や今後の開発のルール作りの動向がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99086",
+      "source": "NHK",
+      "published": "2026-12-28T19:23:45+09:00",
+      "tags": {
+        "industries": [
+          "IT"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "子ザルのパンチ悼む声続く SNS上では園をひぼう中傷する投稿も",
+      "summary": "母親代わりにぬいぐるみを連れ歩く姿で人気を集めたニホンザルの「パンチ」が死んでから2週間が過ぎました。千葉県市川市の動植物園には今も多くの人が訪れている一方、SNSでは園への誹謗中傷も確認されています。",
+      "why_important": "動物園の飼育環境やSNS上でのトラブルへの対策を考えるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98877",
+      "source": "NHK",
+      "published": "2026-12-28T19:15:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "ゼレンスキー氏「国産ミサイルでロシア攻撃成功」",
+      "summary": "ウクライナのゼレンスキー大統領は、国産ミサイルを使用してロシア領内の重要施設に対する攻撃に初めて成功したと発表し、その戦果を誇示しました。",
+      "why_important": "ウクライナ情勢の軍事的な戦況や兵器開発の現状がわかるため",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13QjV0cGw3Zy1Yc2NqRHhONWN1Y1BCWnZISS1DamxRQ1pzbnhMYWpqV0FFTXhzM2VuRU9rOFNRWno0OVJfeWd3ZkhMN0dzUVVVQnhTdTRYTkkzVnVYNEs2clBnZENsbFRDQ296RWo1bVg3WXQ1R1g4X3VrR0RvVjg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-28T18:06:17+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害",
+      "summary": "インターネット通販で注文したiPadなどの高額商品が自宅に届く前に、何者かに勝手に配達先を変更されて盗まれる被害が複数確認されています。宅配会社などが注意を呼びかけています。",
+      "why_important": "ネットショッピング時の配送トラブルや詐欺の手口を知るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98879",
+      "source": "NHK",
+      "published": "2026-12-28T17:28:19+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流",
+          "小売"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "イオンネットスーパー 不正アクセスで利用一時停止",
+      "summary": "イオンリテールは、ネットスーパーのサイトが不正アクセスを受けたため、サービスの利用を一時停止すると発表しました。個人情報の安全確認が進められています。",
+      "why_important": "利用しているネットサービスのセキュリティ対策の現状がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98850",
+      "source": "NHK",
+      "published": "2026-12-28T14:55:04+09:00",
+      "tags": {
+        "industries": [
+          "小売"
+        ],
+        "hobbies": []
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11371,
+    "output": 2629
+  },
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:19:32+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
