@@ -1,0 +1,359 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "高市首相 年頭所感“責任ある積極財政元年”",
+        "summary": "高市総理大臣は令和9年の年頭所感を発表し、責任ある積極財政元年としてGDP拡大での好循環実現や4月からの食料品消費税減税の実施に意欲を示しました。経済最優先での政権運営を進める方針を明らかにしています。",
+        "why_important": "4月から食料品の消費税減税が実施されるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+        "source": "NHK",
+        "published": "2027-01-01T00:03:00+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "トランプ氏、カナダ車への関税を35%に引き上げ 米国民が代償払うことに",
+        "summary": "トランプ米大統領はカナダ製の自動車に対する関税を35%に引き上げる方針を示しました。北米協定の軽減は継続されるものの、日本メーカーの北米事業やサプライチェーンにも悪影響が及ぶおそれがあります。",
+        "why_important": "自動車業界の業績や採用活動に影響が出るため",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dXhzVTNTUmwtbEdrbTIzNkNqblAtVFdwaW9hem1mNjBObWdLZ3REOXJmU2pFVjVYREdzOUEwSnlkQmdnVVMtLTEtVDNCbVcwU2tNMnM3WXppeDdQX2FYOXh3aGlkeWZzbjJKRGVaTHpvbllpTkJ3V3BJZmZCQUk?oc=5",
+        "source": "Yahoo!ニュース",
+        "published": "2027-01-01T08:54:00+09:00",
+        "tags": {
+          "industries": [
+            "メーカー",
+            "商社"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+        "summary": "ヨーロッパ連合はウクライナへの軍事侵攻を続けるロシアへの圧力を強めるため、ロシア産の液化天然ガスの輸入を1日から全面的に禁止しました。エネルギー供給や国際的な価格動向に影響を与える可能性があります。",
+        "why_important": "エネルギー価格や物価全般の高騰につながるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+        "source": "NHK",
+        "published": "2027-01-01T09:10:16+09:00",
+        "tags": {
+          "industries": [
+            "インフラ"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "地方国立大の授業料を無償化へ、2027年度の入学生から",
+        "summary": "地方国立大学の授業料を無償化する方針が示され、2027年度の入学生から適用される見通しとなりました。対象となる学生の経済的な負担が大きく軽減される仕組みとして注目されています。",
+        "why_important": "大学進学や在学中の学費負担が大幅に減るため",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fV1lTNVNwSVZTNnoydWRuX1VQWG5tS25hOWVqTngyRGRoM1lkQzdFTnBhRFJWYlptRndPcXFLSkFEYjVhX0JSeTVPWVNYbXdtS2Y5WmhBeEJXUnUxRjl5OWJGMA?oc=5",
+        "source": "재경일보",
+        "published": "2026-12-31T22:15:06+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "最低賃金１１００円台後半の公算 物価高配慮で引き上げへ",
+        "summary": "政府や関係機関の議論において、全国の最低賃金が１１００円台後半に引き上げられる公算となりました。物価高に配慮した継続的な賃上げが進められています。",
+        "why_important": "アルバイトの時給や手取り収入が変わるため",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SUTFEeV9fSzFkZ1hBemZoRi1ndFVPWVlKTC1XNUl5LVZKVHM3Q0FIX0hUdW5JMlp4VjdjamZsYVlJN2Y5QlRyT2hlTVR4eUVGV2pNaXlJcUVpRHRfdjdlYklEZ1VrS0YyU2ZPbFBQM1V3VE1i?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T02:19:44+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "「こどもNISA」 1月から開始へ",
+        "summary": "個人投資家向けの優遇税制であるNISAにおいて、つみたて投資枠の年齢制限が1月から撤廃されます。これにより0歳から17歳の未成年も利用できるようになります。",
+        "why_important": "若い世代からの資産形成の選択肢が広がるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
+        "source": "NHK",
+        "published": "2026-12-31T11:26:00+09:00",
+        "tags": {
+          "industries": [
+            "金融"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "岡山大、留学生授業料２・５倍に ２７年度入学から、国立大で最高",
+        "summary": "岡山大学は、2027年度に入学する留学生の授業料を現在の2.5倍に引き上げる方針を固めました。国立大学の中で最高水準の金額設定となります。",
+        "why_important": "大学の学費や留学生の経済環境が変わるため",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Z1hOZk9CcFlMeHY5RzJ1T1V1bXJaQVhKaG5RWW9XYlkzTm84TTJTU3RZd1hpMnVCOF9vWUo3Nmp5bV94MmN3Qk5Gby1GME5wS1JaVzlKQkF2U3dKWXVJMEkxTnRNMFpiQUprdVFsMnI4R3M1NXc?oc=5",
+        "source": "山陽新聞",
+        "published": "2026-12-31T07:32:23+09:00",
+        "tags": {
+          "industries": [
+            "公務員"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "大学３年の３月から採用選考開始 就活日程前倒し、政府が指針公表",
+        "summary": "政府は大学3年の3月から採用選考を開始するよう就活日程の前倒しに関する指針を公表しました。企業の採用活動がこれまでより早期化する動きが本格化します。",
+        "why_important": "就職活動のスケジュールや準備の時期が早まるため",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXlGZWVFQWkwWVJORVV0Y1NEY1RHZGJoQ1ZqV2d0MTl3WldJRTZlQkZheEFqNUMzWUJtLVBPTGJ3NnBBeHJCOTQ4ajJsMWRDcmQxWmhfVkN5ckpRd0xOckhZYkhfLUw1eWZMRGc0dWlXSVhUOTZDX3p1QmJaeVhmcDJKS0gwUUxJ?oc=5",
+        "source": "山陽新聞",
+        "published": "2026-12-31T14:07:54+09:00",
+        "tags": {
+          "industries": [
+            "マスコミ・広告"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "ファストリ初任給４０万円 リーダー候補、来年３月",
+        "summary": "ファーストリテイリングは、来年3月に入社するリーダー候補の新卒社員の初任給を40万円に引き上げると発表しました。優秀な人材を確保するための大型の賃上げが続いています。",
+        "why_important": "大企業の初任給や業界全体の賃上げの目安になるため",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXMk1UYUtDMFpVOUJkd05Hemt6YV8ydzNvczYtQ0xZQWRiYWx4TmZBaldMQS1xZUJqWjh4QVVBdWdGSXEtX3lJZkJqUnlEeF9HMnc?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T07:51:32+09:00",
+        "tags": {
+          "industries": [
+            "小売"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "賃上げ６％中心、５％以上 連合、２７年春闘方針決定",
+        "summary": "労働組合の中央組織である連合は、2027年の春闘において賃上げ率6%中心、5%以上を掲げる方針を正式に決定しました。物価高を上回る賃上げの実現を目指します。",
+        "why_important": "来春の初任給や社員の賃金水準に直接影響するため",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFbV9aeUlFQzIwOGwtU2k4Z2tGTEZpMFBHWHo5akJIcC1hUWh6R0ptUDVvSEE5VjVUTTlkUzBTZ2puTUw5V3l4dDRxemtiX3Fwa2pPc2xGNmpheUVfc3BzdmtzRQ?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T06:33:45+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+        "summary": "経団連の会長は2027年の春闘に向け、大企業側から取引先の中小企業に対してコスト上昇分の価格転嫁を積極的に働きかけるよう求めました。中小企業の高い水準の賃上げにつなげるねらいがあります。",
+        "why_important": "中小企業の給与水準や就職先の選択肢に影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+        "source": "NHK",
+        "published": "2027-01-01T00:05:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "【大学生のお金と就活調査 Vol.3】就活での生成AI利用は74.5%。ツール利用者の61.6%がChatGPT・Geminiなど複数ツールを併用",
+        "summary": "大学生のお金と就活に関する調査によると、就職活動で生成AIを利用した学生は74.5%に達しました。そのうち61.6%が複数のツールを併用していることが分かっています。",
+        "why_important": "就活でのAI活用の標準的な動きがわかるため",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hRlVFT2l3WWFVX19vUjBjeVFKYThvTjFodlhPOUhIUXVKVnhMbUhUWUlxWVlBR2RUdEtycU1QcTE0bjJ4Yk13QjQ0MEl1bkh1blVSMFlaR2NrcG8?oc=5",
+        "source": "朝日新聞",
+        "published": "2026-12-31T21:50:39+09:00",
+        "tags": {
+          "industries": [
+            "IT"
+          ],
+          "hobbies": [
+            "テクノロジー"
+          ]
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "東京スカイツリーで初日の出 雲の隙間から昇る太陽に拍手",
+      "summary": "元日の朝、東京スカイツリーの展望台には多くの家族連れなどが訪れました。高さ350メートルからの初日の出を楽しんでいます。",
+      "why_important": "正月のランドマークの様子がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+      "source": "NHK",
+      "published": "2027-01-01T10:29:54+09:00",
+      "tags": {
+        "industries": [
+          "観光"
+        ],
+        "hobbies": [
+          "旅行",
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+      "summary": "強い冬型の気圧配置などの影響により、北日本から西日本の日本海側を中心に大雪となっています。積雪の急増やす非常に強い風による猛吹雪への警戒が呼びかけられています。",
+      "why_important": "帰省や移動の交通機関に大きな影響が出るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+      "source": "NHK",
+      "published": "2027-01-01T07:52:06+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "自然"
+        ]
+      }
+    },
+    {
+      "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
+      "summary": "2026年のニューヨーク株式市場の取引が終了し、ダウ平均株価の年間上昇率は約3%となりました。アメリカの景気やAIへの期待と懸念が交錯する1年となりました。",
+      "why_important": "世界の株式市場や経済の動向が把握できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+      "source": "NHK",
+      "published": "2027-01-01T07:24:14+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "能登半島地震から3年 地震活動は低下も引き続き注意を",
+      "summary": "能登半島地震の発生から1日で3年となりました。現地周辺では地震活動はしだいに低下しているものの、以前の状態には戻っておらず注意が続けられています。",
+      "why_important": "被災地の現在の状況を知る手がかりになるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99827",
+      "source": "NHK",
+      "published": "2027-01-01T06:26:30+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
+      "summary": "多くのタイトルを保持する藤井聡太六冠が新年の取材に応じました。将棋の持つ難しさや奥深さを引き出せるような将棋を目指したいと今年の抱負を語っています。",
+      "why_important": "トップ棋士の今年にかける姿勢がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
+      "source": "NHK",
+      "published": "2027-01-01T05:07:00+09:00",
+      "tags": {
+        "industries": [
+          "エンタメ"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
+      "summary": "大みそかに恒例のNHK紅白歌合戦が東京のNHKホールで開催されました。今年のテーマのもとで様々なアーティストによる熱演が繰り広げられました。",
+      "why_important": "年末の代表的な文化行事の様子がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+      "source": "NHK",
+      "published": "2027-01-01T00:45:00+09:00",
+      "tags": {
+        "industries": [
+          "マスコミ・広告",
+          "エンタメ"
+        ],
+        "hobbies": [
+          "音楽"
+        ]
+      }
+    },
+    {
+      "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
+      "summary": "大みそかの夜、秋田県男鹿市では鬼のような面をかぶった男性が家々をまわる伝統行事の男鹿のナマハゲが行われました。無病息災を願う地域の行事として親しまれています。",
+      "why_important": "日本の伝統的な年末行事の様子がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99781",
+      "source": "NHK",
+      "published": "2026-12-31T19:55:32+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "18歳の新成人は110万人 過去4番目の少なさ 総務省推計",
+      "summary": "新年を18歳で迎えた新成人は全国で110万人となりました。前の年より1万人増えたものの、総務省の推計開始以来では4番目の少なさとなっています。",
+      "why_important": "若年層の人口動態の現状が把握できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99620",
+      "source": "NHK",
+      "published": "2026-12-31T17:53:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "年末ジャンボ宝くじ 当選番号決まる",
+      "summary": "1等と前後賞あわせて10億円が当たる年末ジャンボ宝くじの抽せん会が開催されました。今年の当せん番号が決定し、多くの注目を集めています。",
+      "why_important": "年末の風物詩の話題として知っておけるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99695",
+      "source": "NHK",
+      "published": "2026-12-31T14:44:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付",
+      "summary": "出産の無償化に向け、公的医療保険を活用した新たな仕組みが2028年2月から始まります。基本単価を55万円としたうえで、すべての妊婦に2万円の現金給付を行う方針です。",
+      "why_important": "将来の出産や子育てに関わる制度が変わるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99619",
+      "source": "NHK",
+      "published": "2026-12-31T10:42:00+09:00",
+      "tags": {
+        "industries": [
+          "医療・製薬",
+          "公務員"
+        ],
+        "hobbies": [
+          "健康"
+        ]
+      }
+    },
+    {
+      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+      "summary": "グーグルの生成AIであるGeminiのプログラムコードがサイバー攻撃によって外部に流出しました。グーグルはAIの安全性を守るためには幅広い連携が必要であると訴えています。",
+      "why_important": "主要なAIサービスのセキュリティ動向がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+      "source": "NHK",
+      "published": "2026-12-31T08:51:00+09:00",
+      "tags": {
+        "industries": [
+          "IT"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
+      "summary": "三井住友銀行は1兆円規模の資金を投じて、インドの大手銀行を買収することを正式に発表しました。成長を続けるインド市場に本格進出し、現地企業の資金需要を取り込む狙いがあります。",
+      "why_important": "メガバンクの海外展開やグローバル戦略がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
+      "source": "NHK",
+      "published": "2026-12-30T20:24:00+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11382,
+    "output": 2739
+  },
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:45:37+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
