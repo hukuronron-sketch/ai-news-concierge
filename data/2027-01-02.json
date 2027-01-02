@@ -1,0 +1,324 @@
+{
+  "categories": {
+    "must_know": [
+      {
+        "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+        "summary": "アメリカとイスラエルはイランに対し大規模な攻撃を行ったことを明らかにし、イラン側もミサイル攻撃で報復を開始しました。双方の衝突による戦闘の激化やエネルギー供給への影響が懸念されています。",
+        "why_important": "原油価格の急騰や世界経済に大きな影響を与えるため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+        "source": "NHK",
+        "published": "2027-01-02T10:35:29+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+        "summary": "アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました。発動されれば、各国の自動車メーカーのサプライチェーンに打撃となります。",
+        "why_important": "自動車業界全体のサプライチェーンや採用に影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+        "source": "NHK",
+        "published": "2027-01-01T20:17:38+09:00",
+        "tags": {
+          "industries": [
+            "メーカー",
+            "商社"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+        "summary": "ヨーロッパ連合（EU）は、ウクライナへの軍事侵攻を続けるロシアに圧力を強めるため、1日からロシア産のLNG（液化天然ガス）の輸入を全面的に禁止しました。",
+        "why_important": "世界のエネルギー市場や燃料価格に直結するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+        "source": "NHK",
+        "published": "2027-01-01T09:10:16+09:00",
+        "tags": {
+          "industries": [
+            "インフラ"
+          ],
+          "hobbies": []
+        }
+      }
+    ],
+    "students": [
+      {
+        "title": "【甲南大学の学費】2027年4月入学から年7万5000円上がる。経済学部の4年間は「481万9000円」で、改定前より30万円増える",
+        "summary": "甲南大学は2027年4月入学から学費を引き上げ、経済学部の4年間では改定前より30万円増えることになります。全国の大学で学費改定の動きが続いています。",
+        "why_important": "大学の学費負担が増え生活費の計画に直結するため",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FU1VXRmcwSGsySlFnZUw3Y01STUx6a2JpVlFuM2doZVpMSURJSWtUOUU5RkJfNUh4RnZyLVh5YjRvcDd1cUdWS3J5Z24?oc=5",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "published": "2027-01-02T07:17:00+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "スターバックス、日本初の従業員向け奨学金制度開始 子ども・若者支援を強化",
+        "summary": "スターバックスは日本初となる従業員向けの奨学金制度を開始し、子どもや若者への支援を強化します。アルバイトとして働く学生の学びを支える新たな取り組みとして注目されます。",
+        "why_important": "アルバイト先の福利厚生や奨学金支援が充実するため",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KTWNzRGtzTTkzVU5IN2xUUHRmQmpvREtJYWNfemg2YlVSQk1lMDFXZWFEQlhXV0pLZ0NhVW54M0NTQXRXXzZMNkNtWURKc1h0NU5JbThBbTJpWGdMdjVTelpkaW9ZZ3VLWFV3SExVcw?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T07:50:12+09:00",
+        "tags": {
+          "industries": [
+            "小売",
+            "食品"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "岡山大、留学生授業料２・５倍に ２７年度入学から、国立大で最高",
+        "summary": "岡山大学は2027年度に入学する留学生の授業料を現在の2.5倍に引き上げる方針を固めました。国立大学の中で最高水準の金額となります。",
+        "why_important": "国立大学における学費や留学生支援の基準が変わるため",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAydEZHVS1JbS1IRGVfbVBlNTJVeC04a2xOM29feHVtalFpSmUyNllINTNVVVNWVDR6LWVGcnRNVzUxWUc5Z1ctSzRfS3praVIzQjNka2tMSE1QV2c?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T04:56:52+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "最低賃金、過去最高の１１７６円 平均時給４・９％、５５円アップ",
+        "summary": "全国の最低賃金は過去最高の平均1176円となり、前年から4.9％、55円アップしました。物価高に配慮した引き上げが全国で続いています。",
+        "why_important": "アルバイトの時給や自分の収入に直接関わるため",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBacFY1aFd2YXpZX1Z0WUN5WWt2ME5nZFpMcFZOTVF2RmUyZHFWa09tNmZtUmxGQk83OE13UXIyX0FoNjBwMXhKQlNPNkxfNUp2U1pSUWxvV3Y?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T00:45:33+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      }
+    ],
+    "job_hunting": [
+      {
+        "title": "春闘第2回賃上げ集計結果 3年連続賃上げ率5％以上の高水準を維持(2) | 【長崎】21市町いまコレ！",
+        "summary": "春闘の第2回賃上げ集計結果において、3年連続で賃上げ率5％以上の高水準が維持される見通しとなりました。企業の賃上げの動きが広がっています。",
+        "why_important": "来年の初任給や賃金水準のベースが決まるため",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbDV6MWRDbENFQkZ3dnVIWERGOEdZcUNZSkY4VUd4OFg3R25LdE1rcjJid1RZWXVXUzhpeEMyR1BHRWE2RF9QSkVQWDlGNHNFRWlUMm92VnVqX0lxb1NQUzdKT0VJVEgx?oc=5",
+        "source": "NCC長崎文化放送",
+        "published": "2027-01-01T20:51:25+09:00",
+        "tags": {
+          "industries": [
+            "金融",
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "就活開始、３カ月前倒し 卒業１年前の３月から",
+        "summary": "就職活動の開始時期が従来のスケジュールから3カ月前倒しされ、卒業1年前の3月から本格化することになりました。準備期間の短縮に対応が求められます。",
+        "why_important": "就活スケジュールや選考対策の計画が大きく変わるため",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BMF8tQ3pMTzl1TVJtRUFhcGRGbkZhOFhld2pqNGNQUkVMRWJRSTlyb0h4dkxUUjZYWUg1RFp5Y2ZkQktUaGlmb1N5TEswS2o0NmIwTDFodlR3aVM2VVJqTmJ4a01YUGRmb0JqLXZHMk9jVXk2RWxv?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T09:19:20+09:00",
+        "tags": {
+          "industries": [],
+          "hobbies": []
+        }
+      },
+      {
+        "title": "ファストリ初任給４０万円 リーダー候補、来年３月",
+        "summary": "ファーストリテイリングはリーダー候補の新入社員の初任給を40万円に引き上げる方針を来年3月に控えています。優秀な人材を確保するための高額初任給の動きが注目されます。",
+        "why_important": "大企業の初任給の相場や採用基準の目安になるため",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXMk1UYUtDMFpVOUJkd05Hemt6YV8ydzNvczYtQ0xZQWRiYWx4TmZBaldMQS1xZUJqWjh4QVVBdWdGSXEtX3lJZkJqUnlEeF9HMnc?oc=5",
+        "source": "山陽新聞",
+        "published": "2027-01-01T07:51:32+09:00",
+        "tags": {
+          "industries": [
+            "小売"
+          ],
+          "hobbies": [
+            "ファッション"
+          ]
+        }
+      },
+      {
+        "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+        "summary": "経団連の会長は2027年の春闘に向け、大企業側から取引先の中小企業に対してコスト上昇分の価格転嫁を積極的に働きかけるよう求めました。中小企業の賃上げにつながるかが焦点です。",
+        "why_important": "中小企業志望の学生の初任給や賃上げに影響するため",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+        "source": "NHK",
+        "published": "2027-01-01T00:05:00+09:00",
+        "tags": {
+          "industries": [
+            "商社",
+            "メーカー"
+          ],
+          "hobbies": []
+        }
+      }
+    ]
+  },
+  "extra": [
+    {
+      "title": "北・東日本で大雪のおそれ 北海道では猛吹雪も 交通影響警戒",
+      "summary": "強い冬型の気圧配置の影響で北日本や北陸を中心に大雪となっており、風が強い北海道では猛吹雪が見込まれています。帰省やUターンの交通機関への影響に警戒が必要です。",
+      "why_important": "交通機関の乱れで帰省や移動に支障が出るため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
+      "source": "NHK",
+      "published": "2027-01-02T10:31:56+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": [
+          "旅行"
+        ]
+      }
+    },
+    {
+      "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
+      "summary": "2027年の日本経済は企業の設備投資がけん引し緩やかな成長が続く見通しですが、個人消費の強さについては見方が分かれています。賃上げを通じた消費の動向が注目されます。",
+      "why_important": "今年の景気動向や就職先の業績見通しを把握できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
+      "source": "NHK",
+      "published": "2027-01-02T05:16:00+09:00",
+      "tags": {
+        "industries": [
+          "金融"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "中国AI法 国家安全脅かす情報生成を禁止、企業に対策を義務付け 米にらみ年内成立も",
+      "summary": "中国は国家安全を脅かす情報の生成を禁止し、企業に対策を義務付ける初の包括的なAI法の草案を公表しました。アメリカを念頭に置いた規制の動きが強まっています。",
+      "why_important": "IT企業の開発やグローバル展開に大きな制限がかかるため",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IYmVwVkk0cFpEeWYwVDJHaXhleFRsMXBhRlFTTy1WNHBYd2F3em9tLXkyM0hwQXlYOENyZFBLTVhvT0JnVjhXUnp6VkZnRDEtajVTWlZCd1VPUHJ5Y0xhN3lZUW9SOGFLYXNWamtnU0VCTENWR2c?oc=5",
+      "source": "産経ニュース",
+      "published": "2027-01-01T19:05:37+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "メーカー"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+      "summary": "郵便事業の赤字が続く日本郵便は、はがきの料金を10月にも現在の85円から120円に値上げする方針を固めました。人件費や輸送費の上昇が背景にあります。",
+      "why_important": "身近な郵便料金やサービスの価格が変わるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+      "source": "NHK",
+      "published": "2027-01-01T13:10:16+09:00",
+      "tags": {
+        "industries": [
+          "運輸・物流"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "【岡山大学】四足歩行ロボットが今年もレモン畑へ！岡山大学生が代表を務めるベンチャー企業が寄島町で自動収穫実験を実施",
+      "summary": "岡山大学の学生が代表を務めるベンチャー企業が、四足歩行ロボットを使ったレモン畑での自動収穫実験を実施しました。農業の省力化に向けた技術実証が進められています。",
+      "why_important": "最新のロボット技術が農業分野で実用化に近づいているため",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00c2lkbnBySGZCNDR3bzFzRjN1X21rMzc0LWlkaUFRY0xibWx5TUFPcmFXNW9QMUJUanZkZDlycmVMN196WW5FMkY2Zm9RcUxSYnc?oc=5",
+      "source": "山陽新聞",
+      "published": "2027-01-01T11:12:29+09:00",
+      "tags": {
+        "industries": [
+          "IT",
+          "メーカー"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "財界3団体トップ、いずれも「変革」意識 投資と賃上げも 年頭所感",
+      "summary": "財界3団体のトップが年頭所感を発表し、いずれも変革の意識を持ちながら投資と賃上げに取り組む方針を示しました。日本企業の新しい成長に向けた動きが始まっています。",
+      "why_important": "今年のビジネスや経済の方向性を占うことができるため",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NX1pfczM2eF9GNFRmRDZaVFltZ2U2blMySEEyekRBSzUyZWk1V055eWF4QmVfRFpON3BLN1ppeTdBS05DdU44NjNKWFphdzJYTXo1cVJpelNDUHNHQ01SdXFfMzBvTGs?oc=5",
+      "source": "朝日新聞",
+      "published": "2027-01-01T09:30:00+09:00",
+      "tags": {
+        "industries": [
+          "金融",
+          "商社"
+        ],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
+      "summary": "2026年のニューヨーク株式市場のダウ平均株価の年間上昇率は約3％となりました。当初はAIへの期待感から上昇したものの、後半はリスクも意識される展開となりました。",
+      "why_important": "世界の株式市場やAI関連のトレンドを理解できるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+      "source": "NHK",
+      "published": "2027-01-01T07:24:14+09:00",
+      "tags": {
+        "industries": [
+          "金融",
+          "IT"
+        ],
+        "hobbies": [
+          "テクノロジー"
+        ]
+      }
+    },
+    {
+      "title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
+      "summary": "主要6タイトルを保持する藤井聡太六冠が新年の抱負を語り、将棋の持つ難しさや奥深さを引き出せるような対局を目指していくと意気込みを示しました。",
+      "why_important": "トップ棋士の今年にかける姿勢を知ることができるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
+      "source": "NHK",
+      "published": "2027-01-01T05:07:00+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": []
+      }
+    },
+    {
+      "title": "「スラムダンク奨学金」奨学生が決定 身長176センチ、ポイントガードの高3・佐藤凪さん",
+      "summary": "バスケットボールの才能ある若者を支援する「スラムダンク奨学金」の新たな奨学生として、身長176センチの高校3年生・佐藤凪さんが決定しました。",
+      "why_important": "スポーツ界で活躍する若手アスリートの挑戦がわかるため",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfdERyWTZybWUtWnBrWjd5QVVmR0tLRGFueENLV3Y0dkhQTG5GdnNfdkIzMGNJZGNJek13czNfYzJGU3ExWDVQdGlNazVxcHlocGc?oc=5",
+      "source": "山陽新聞",
+      "published": "2027-01-01T02:49:05+09:00",
+      "tags": {
+        "industries": [],
+        "hobbies": [
+          "スポーツ"
+        ]
+      }
+    },
+    {
+      "title": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
+      "summary": "大みそかの恒例行事である第77回NHK紅白歌合戦が開催されました。「こえていこう、歌とともに。」をテーマに、司会を芦田愛菜さんと堺雅人さんらが務めました。",
+      "why_important": "年末のエンタメ業界の大きなイベントの動向がわかるため",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+      "source": "NHK",
+      "published": "2027-01-01T00:45:00+09:00",
+      "tags": {
+        "industries": [
+          "マスコミ・広告",
+          "エンタメ"
+        ],
+        "hobbies": [
+          "音楽"
+        ]
+      }
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "tokens": {
+    "input": 11382,
+    "output": 2446
+  },
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:46:30+09:00",
+  "article_count": 100,
+  "failed_feeds": []
+}
